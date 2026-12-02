@@ -1,3 +1,7 @@
 User-agent: *
 Disallow: /ig/
-Disallow: /zhenska-svoboda/dostap-7q4m2k/
+Disallow: /zhenska-svoboda/dostap-
+Disallow: /zhenska-svoboda/bonus-
+Disallow: /naruchnici/blagodarya/
+Disallow: /sledvashta-stapka/
+Disallow: /blagodarya-ti/
