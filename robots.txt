@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /ig/
+Disallow: /zhenska-svoboda/dostap-7q4m2k/
