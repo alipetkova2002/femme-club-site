@@ -227,6 +227,11 @@ body{font-size:16px}
 .offer .amt{font:400 clamp(54px,7vw,84px)/1 var(--serif);background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;margin:14px 0}
 .offer .covers{display:flex;justify-content:center;gap:10px;margin:26px 0}
 .offer .covers img{width:17%;max-width:110px;box-shadow:0 20px 30px -20px rgba(10,59,47,.6)}
+.peek{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.peek img{width:100%;border:1px solid var(--line);box-shadow:0 24px 40px -28px rgba(10,59,47,.5);background:#fff}
+.endf .gf{margin:30px auto 0;text-align:left}
+.paths .ls{margin-top:12px}
+@media (max-width:640px){.paths{grid-template-columns:1fr}.truths{grid-template-columns:1fr}}
 .next2{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:clamp(28px,4vw,48px);border:1px solid var(--line);background:#fff}
 @media (max-width:960px){.next2{grid-template-columns:1fr}}
 @media (max-width:640px){.duo{grid-template-columns:1fr 1fr}}
@@ -249,7 +254,7 @@ body{font-size:16px}
 <script>document.querySelectorAll('.rv').forEach(function(x){x.classList.add('on')})</script><script>
 document.querySelectorAll('.gf').forEach(function(f){var er=f.querySelector('.err'),fr=f.querySelector('iframe'),sent=false,go=f.dataset.go,ok=f.nextElementSibling;
 fr.addEventListener('load',function(){if(!sent)return;if(go){location.href=go}else if(ok){f.hidden=true;ok.hidden=false}});
-f.addEventListener('submit',function(ev){var m=f.elements['EMAIL'];if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m.value.trim())){ev.preventDefault();er.hidden=false;m.focus();return}er.hidden=true;m.value=m.value.trim();sent=true;f.classList.add('busy')})});
+f.addEventListener('submit',function(ev){var m=f.elements['EMAIL'];if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m.value.trim())){ev.preventDefault();er.hidden=false;m.focus();return}er.hidden=true;m.value=m.value.trim();sent=true;try{sessionStorage.setItem('ap_lead','1')}catch(x){}f.classList.add('busy')})});
 </script><script>
 (function(){var L={"": "https://buy.stripe.com/6oUeVf8MT3TrcqfbJS0x204", "k": "https://buy.stripe.com/4gM28t7IPgGd4XN3dm0x205", "p": "https://buy.stripe.com/bJefZjgflcpX89Z01a0x206", "kp": "https://buy.stripe.com/fZu7sNgfl75D89Z6py0x207"};
 document.querySelectorAll('.bwrap').forEach(function(w){var bs=w.querySelectorAll('input[data-b]'),a=w.querySelector('.buyff'),s=w.querySelector('.sum');
