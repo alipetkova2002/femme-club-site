@@ -359,6 +359,26 @@ main>section.simple:first-child .offer a:not(.btn),main>section.simple:first-chi
 main>section.simple:first-child .dl a{color:var(--ink)!important;background:#fff}
 main>section.simple:first-child .dl a span{color:var(--gold-d)!important}
 .dl a:hover{border-color:#B8934C}
+/* ОБЛИ ъгли */
+:root{--r:28px;--ri:18px;--rb:18px}
+@media (max-width:640px){:root{--r:22px;--ri:13px;--rb:16px}}
+.btn{border-radius:var(--rb)}
+nav .btn{border-radius:14px}
+.her::before,.frame img,.shot,.vid video,.vids figure{border-radius:var(--r)}
+.her::before{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.vids video{border-radius:var(--ri)}
+.her::after,.frame::before{border:0;border-radius:var(--r);padding:1px;background:var(--foil);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.glass{border-image:none;border-color:#C9A35B;border-radius:var(--r)}
+.paths div,.truths li,.quotes figure,.vs div,.modz li,.guar,.bonus,.next,.next2,.offer,.comm div,.dirs div,.price{border-radius:var(--r)}
+.paths div::before,.truths li::after,.quotes figure::before,.vs div::before,.modz li::after,.guar::before,.bonus::before,.next::before,.next2::before,.offer::before,.price::before{border-radius:var(--ri)}
+.price,.offer,.bonus,.guar{border:1px solid transparent;border-image:none;background:linear-gradient(#fff,#fff) padding-box,var(--foil) border-box}
+.mk label,.bump,.dl a,main>section.simple:first-child .dl a{border-radius:var(--rb)}
+.gf input[type=email]{border-radius:var(--rb)}
+.gf .ok input,.bump input{border-radius:7px}
+.covers img,.duo img,.peek img,.bonus img{border-radius:14px}
+.offer .covers img{border-radius:8px}
+.modz li.bonus{display:block;max-width:none;padding:38px 34px;border:0}
+.modz li.bonus::before{position:static;inset:auto;border:0;border-radius:0;margin-bottom:10px}
 </style></head><body lang="und">
 <nav id="nav" class="on"><div class="in"><a class="logo" href="/"><svg class="amark" viewBox="380 380 1240 1060" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Лого Александрина Петкова"><defs><linearGradient id="apg" gradientUnits="userSpaceOnUse" x1="350" y1="350" x2="1650" y2="1650"><stop offset="0" stop-color="#7A5C25"/><stop offset="0.3" stop-color="#B08A44"/><stop offset="0.5" stop-color="#D6B877"/><stop offset="0.6" stop-color="#BF9A52"/><stop offset="0.85" stop-color="#8A6A2E"/><stop offset="1" stop-color="#A98545"/></linearGradient></defs><polygon points="980,600 1046,600 1336,1420 1214,1420" fill="url(#apg)"/><polygon points="980,600 998,600 717,1420 699,1420" fill="url(#apg)"/><rect x="628" y="1404" width="160" height="16" fill="url(#apg)"/><rect x="1150" y="1404" width="250" height="16" fill="url(#apg)"/><rect x="420" y="1147.5" width="1160" height="5" fill="url(#apg)"/><rect x="800" y="1141" width="360" height="18" fill="url(#apg)"/><path d="M408 1138 L420 1150 L408 1162 L396 1150 Z" fill="url(#apg)"/><path d="M1592 1138 L1604 1150 L1592 1162 L1580 1150 Z" fill="url(#apg)"/><path d="M1016 400 Q1028.6 457.4 1086 470 Q1028.6 482.6 1016 540 Q1003.4 482.6 946 470 Q1003.4 457.4 1016 400 Z" fill="url(#apg)"/></svg><b>Александрина Петкова</b></a></div></nav>
 <main><section class="simple"><div class="in"><h1>Готово! <em>Твоите бонуси</em></h1><p class="lead">Свали ги и ги запази до наръчниците.</p><div class="dl"><a href="kukichki.pdf" download>100 кукички за Reels и Stories <span>СВАЛИ ↓</span></a><a href="plan-90-dni.pdf" download>90-дневен план за съдържание <span>СВАЛИ ↓</span></a></div></div></section>
