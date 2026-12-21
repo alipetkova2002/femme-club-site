@@ -5,7 +5,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Montserrat:wght@500;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fff;--ivory:#FBF8F2;--champ:#F4EDE0;--ink:#1B1916;--mute:#6B645A;--line:#E7DDCB;
---gold:#A8843F;--gold-d:#7E6128;--em:#0E5040;--em-d:#0A3B2F;--em-l:#1F6B55;--sage:#F1F5F1;--foil:linear-gradient(100deg,#7E6128 0%,#B8924B 22%,#E9D49E 46%,#C49C55 62%,#8C6C2E 100%);
+--gold:#A8843F;--gold-d:#7E6128;--em:#6B3F4A;--em-d:#0A3B2F;--em-l:#1F6B55;--sage:#F1F5F1;--foil:linear-gradient(100deg,#7E6128 0%,#B8924B 22%,#E9D49E 46%,#C49C55 62%,#8C6C2E 100%);
 --serif:"Oranienbaum","Times New Roman",serif;--logo:"Oranienbaum",serif;--sans:"Montserrat",system-ui,sans-serif;--body:"Open Sans",system-ui,sans-serif;--w:1180px;--gap:clamp(72px,10vw,140px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:light;-webkit-text-size-adjust:100%}
@@ -379,6 +379,112 @@ nav .btn{border-radius:14px}
 .offer .covers img{border-radius:8px}
 .modz li.bonus{display:block;max-width:none;padding:38px 34px;border:0}
 .modz li.bonus::before{position:static;inset:auto;border:0;border-radius:0;margin-bottom:10px}
+</style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Oranienbaum&display=swap" rel="stylesheet"><style id="rose">/* РОЗОВА ПРОБА: светлорозова коприна + злато, като кориците на академията */
+:root{--paper:#FFFBFB;--ivory:#FBF1F3;--champ:#F6E3E8;--ink:#42272D;--mute:#76575E;--line:#EBD2C6;--gold:#8A6426;--gold-d:#74521B;--em:#74521B;--em-d:#5C3F12;--em-l:#A67A32;--sage:#FBEDF0;--night:#F1D6DD;--mint:#F1D3DB;
+--foil:linear-gradient(105deg,#A47B35 0%,#D9B873 22%,#FBEFCB 40%,#CDA45C 56%,#A98040 74%,#E6CB8D 100%);
+--foil-d:linear-gradient(105deg,#7A5518 0%,#A67A30 28%,#B78D42 44%,#8F6622 66%,#75510F 100%);
+--sh:0 8px 18px -10px rgba(120,62,76,.22),0 40px 64px -34px rgba(120,62,76,.34);
+--serif:"Oranienbaum",serif;--logo:"Oranienbaum",serif;--it:"Cormorant Garamond",serif;--silk:url(/rozi/silk.webp)}
+body{color:var(--ink)}::selection{background:#EBC3CE;color:#42272D}
+h1,h2{color:transparent;background:var(--foil-d);-webkit-background-clip:text;background-clip:text;text-transform:uppercase;letter-spacing:.012em;line-height:1.12;padding-bottom:.08em}
+h1{font-size:clamp(36px,4.3vw,62px)}h2{font-size:clamp(31px,3.6vw,50px)}
+h1 em,h2 em,h3 em,.say em{font-family:var(--it);font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;font-size:1.14em;line-height:1}
+h3{color:var(--ink)}.lead{color:var(--ink)}
+em,.hero em,.band em,.end em,.dark em,.glass em{background-image:var(--foil-d)}
+.btn,.btn.gold{color:#3A2408;box-shadow:0 16px 30px -14px rgba(130,84,40,.55)}
+.btn:hover{box-shadow:0 20px 36px -14px rgba(130,84,40,.6)}
+:focus-visible{outline:2px solid #8A6426;outline-offset:3px}
+nav.on{background:rgba(255,248,249,.93)}
+.logo b,nav:not(.on) .logo b{color:var(--gold-d)}
+.hero{background:#F3DCE2}
+.hbg{inset:0;background:url(/rozi/door.webp) 50% 60%/cover!important;transform:none;animation:none;opacity:1;filter:none}
+.glow{display:none}
+.hero::after{background:linear-gradient(90deg,#F4DFE4 0%,rgba(243,220,226,.97) 36%,rgba(243,220,226,.55) 50%,rgba(243,220,226,0) 63%)}
+.hero .in{grid-template-columns:1.12fr .88fr}
+.glass{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 0 40px;color:var(--ink)}
+.glass h1{color:transparent}.glass .lead{color:var(--ink)}.glass .brand{color:var(--gold-d);font:600 13px/1 var(--sans);letter-spacing:.3em}
+.glass .brand::before{content:"";display:block;width:54px;height:34px;margin-bottom:18px;background:url(/rozi/crown.png) left center/contain no-repeat}
+.lang{color:var(--gold-d)}
+.price .lang{color:var(--gold-d);background:var(--sage);border-color:var(--line)}
+.her{height:min(88svh,820px);justify-self:end;margin-right:-30px}
+.her::before,.her::after{display:none}
+.her img{animation:fadein 1.4s ease both;filter:drop-shadow(-10px 14px 26px rgba(110,58,66,.3))}
+.band,.end{background:var(--silk) center/cover #F1D6DD;color:var(--ink)}
+.band .say{color:var(--ink)}.band .lead,.end .lead,.end p{color:var(--ink)}
+.end h2,.end .sign{color:transparent}.end .kick,.band .kick{color:var(--gold-d)}
+.glass,.sign{color:var(--ink)}
+.modz{gap:26px}
+.modz li{padding:0 0 30px;overflow:hidden}
+.modz li>img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:30% 50%}
+.modz li h3,.modz li p{margin-inline:28px}.modz li h3{font-size:25px}
+.modz li::before{position:relative;margin:0 28px 10px;width:max-content;font-size:32px;order:1}
+.modz li{display:flex;flex-direction:column}.modz li>img{order:0;margin-bottom:22px}.modz li h3{order:2}.modz li p{order:3}
+.modz li::after{display:none}
+.modz li.main,.modz li.bonus{display:flex;padding:44px 40px;min-height:300px;justify-content:center;background:linear-gradient(90deg,#F6E3E8 0%,rgba(246,227,232,.96) 42%,rgba(246,227,232,.1) 72%),url(/rozi/m13.webp) 100% 45%/auto 190%;color:var(--ink)}
+.modz li.main h3{color:var(--ink);font-size:32px;max-width:15em}.modz li.main p{color:var(--ink);max-width:27em}.modz li.main h3,.modz li.main p{margin-inline:0}
+.modz li.bonus::before{margin-inline:0;background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
+.vs div:last-child{background:var(--silk) center/cover #F1D6DD;color:var(--ink)}.vs div:last-child h3{color:var(--ink)}.vs div:last-child em{background-image:var(--foil-d)}
+.mk label:has(input:checked){background:#FBEDF0}.mk label{box-shadow:0 8px 18px -12px rgba(120,62,76,.25)}
+.gf .ok input:checked{background-color:#8A6426}
+footer{background:#F1D6DD;color:#6B4A52;border-top:1px solid #DDB9A0}footer a{color:#6B4A14}
+.frame img{object-position:50% 22%}
+@media (max-width:960px){
+.hbg{background-position:30% 0!important;background-size:auto 640px!important;background-repeat:no-repeat!important}
+.hero::after{background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 300px,#F3DCE2 610px)}
+.hero .in{grid-template-columns:1fr}
+.her{justify-self:center;margin:74px 0 0;height:min(112vw,520px)}
+.her img{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.glass{margin-top:-58px;padding:0 0 56px}
+}
+@media (max-width:640px){
+.modz li.main,.modz li.bonus{padding:190px 26px 30px;background:linear-gradient(180deg,rgba(246,227,232,0) 90px,#F6E3E8 185px),url(/rozi/m13.webp) 50% 0/auto 230px no-repeat #F6E3E8}
+.glass .brand{font-size:12px}
+}
+.band .say em{background-image:var(--foil-d)}
+.say em,.band .say em{font-size:1.12em}
+.modz li.main.bonus::before{background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
+@media (min-width:641px){.modz li.main.bonus{background:linear-gradient(90deg,#F6E3E8 0%,#F6E3E8 35%,rgba(246,227,232,.75) 44%,rgba(246,227,232,0) 62%),url(/rozi/m13.webp) 100% 62%/66% auto no-repeat #F6E3E8}}
+@media (max-width:960px){.her img{-webkit-mask-image:none;mask-image:none}
+.her::after{content:"";display:block;position:absolute;z-index:2;left:-50vw;right:-50vw;top:auto;bottom:-2px;height:34%;border:0;border-radius:0;padding:0;-webkit-mask:none;mask:none;background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,.75) 62%,#F3DCE2 100%)}
+.hero::after{background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 330px,#F3DCE2 min(calc(112vw + 74px),594px))}}
+.vs div:last-child h3 em{background:none;color:var(--gold-d)}
+@media (max-width:960px){.hero::after{background:linear-gradient(180deg,rgba(255,246,248,.85) 0,rgba(255,246,248,0) 120px),linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 330px,#F3DCE2 min(calc(112vw + 74px),594px))}}
+@media (max-width:640px){.modz li.main.bonus{background:linear-gradient(180deg,rgba(246,227,232,0) 90px,#F6E3E8 185px),url(/rozi/m13.webp) 50% 0/max(100%,410px) auto no-repeat #F6E3E8}}
+@media (max-width:960px){.her img{filter:none}}
+/* останалите страници (прости, комплект, благодаря) */
+.gift{color:transparent!important;background:var(--foil-d);-webkit-background-clip:text;background-clip:text;font-family:var(--serif)!important}
+main>section.simple:first-child{background:var(--silk) center/cover #F1D6DD;color:var(--ink)}
+main>section.simple:first-child h1,main>section.simple:first-child h2{color:transparent}
+main>section.simple:first-child h3,main>section.simple:first-child .lead,main>section.simple:first-child p{color:var(--ink)}
+main>section.simple:first-child em{background-image:var(--foil-d)}
+main>section.simple:first-child .gift{color:transparent!important;background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
+main>section.simple:first-child .thx,main>section.simple:first-child .note,main>section.simple:first-child .no{color:#6B4A52!important}
+main>section.simple:first-child .thx a,main>section.simple:first-child a:not(.btn){color:#6B4A14!important}
+main>section.simple:first-child .gf label span,main>section.simple:first-child .step,main>section.simple:first-child .kick{color:#6B4A14}
+main>section.simple:first-child .err{color:#9b2c2c}
+main>section.simple:first-child .offer h2,main>section.simple:first-child .next2 h2{color:transparent}
+main>section.simple:first-child .aff,main>section.simple:first-child .val{color:var(--mute)}
+main>section.simple:first-child .btn,main>section.simple:first-child .btn.gold{color:#3A2408!important}
+.offer .amt,.price .amt{background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
+.bump{background:#FFF7F8;border-color:#C39A52}.bump:hover{background:#FBEDF0}.bump:has(input:checked){background:#FBEDF0;border-color:#8A6426}
+.bump b i{color:#8A5A1E}.gf input[type=email]:focus{outline-color:#8A6426}
+.covers img,.duo img,.peek img,.offer .covers img,.bonus img{box-shadow:0 26px 44px -26px rgba(120,62,76,.5)}
+.vid video{background:#FBEFF2}.vids figure{box-shadow:var(--sh)}.vids video{background:#EBD2D9}
+.guar .seal{color:var(--gold-d)}.no{color:var(--mute)}
+.simple ::placeholder{color:#8A6B72}
+/* „Ти си в списъка“ */
+.hero.ty{background:#F3DCE2;color:var(--ink)}.hero.ty::after{display:none}
+.hero.ty .say{background:var(--silk) center/cover #F1D6DD;font:inherit;margin:0;color:var(--ink)}
+.hero.ty h1{color:transparent}.hero.ty h1 em{background-image:var(--foil-d);color:transparent;margin-top:.1em}.hero.ty p,.hero.ty .lead{color:var(--ink)}
+.hero.ty .logo b,.hero.ty a.ln{color:#6B4A14!important}.hero.ty .door{border-left:1px solid #C9A35B}
+footer a,footer .flogo b{color:#6B4A14}
+.simple h1+.lead,.simple h1+p,.simple h2+.lead,.simple h2+p{margin-top:20px!important}
+.simple .step{margin-bottom:14px!important}.simple .btn+p,.simple p.sign{margin-top:26px!important}
+.bump input{appearance:none;-webkit-appearance:none;border:1.5px solid #B08A44;border-radius:6px;background:#fff center/14px no-repeat}
+.bump input:checked{background-color:#8A6426;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2.4'%3E%3Cpath d='M2.5 8.5l3.6 3.6L13.5 4.2'/%3E%3C/svg%3E")}
+.glow{display:none!important}
+@media(min-width:961px){.hero .glass p{max-width:27em}}
+</style><style id="tamno">
 </style></head><body lang="und">
 <nav id="nav" class="on"><div class="in"><a class="logo" href="/"><svg class="amark" viewBox="380 380 1240 1060" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Лого Александрина Петкова"><defs><linearGradient id="apg" gradientUnits="userSpaceOnUse" x1="350" y1="350" x2="1650" y2="1650"><stop offset="0" stop-color="#7A5C25"/><stop offset="0.3" stop-color="#B08A44"/><stop offset="0.5" stop-color="#D6B877"/><stop offset="0.6" stop-color="#BF9A52"/><stop offset="0.85" stop-color="#8A6A2E"/><stop offset="1" stop-color="#A98545"/></linearGradient></defs><polygon points="980,600 1046,600 1336,1420 1214,1420" fill="url(#apg)"/><polygon points="980,600 998,600 717,1420 699,1420" fill="url(#apg)"/><rect x="628" y="1404" width="160" height="16" fill="url(#apg)"/><rect x="1150" y="1404" width="250" height="16" fill="url(#apg)"/><rect x="420" y="1147.5" width="1160" height="5" fill="url(#apg)"/><rect x="800" y="1141" width="360" height="18" fill="url(#apg)"/><path d="M408 1138 L420 1150 L408 1162 L396 1150 Z" fill="url(#apg)"/><path d="M1592 1138 L1604 1150 L1592 1162 L1580 1150 Z" fill="url(#apg)"/><path d="M1016 400 Q1028.6 457.4 1086 470 Q1028.6 482.6 1016 540 Q1003.4 482.6 946 470 Q1003.4 457.4 1016 400 Z" fill="url(#apg)"/></svg><b>Александрина Петкова</b></a></div></nav>
 <main><section class="simple"><div class="in"><p class="step">Стъпка 1 от 2</p><h1>Благодаря ти! <em>Добре дошла.</em></h1>
