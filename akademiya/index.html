@@ -5,7 +5,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Montserrat:wght@500;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fff;--ivory:#FBF8F2;--champ:#F4EDE0;--ink:#1B1916;--mute:#6B645A;--line:#E7DDCB;
---gold:#A8843F;--gold-d:#7E6128;--em:#0E5040;--em-d:#0A3B2F;--em-l:#1F6B55;--sage:#F1F5F1;--foil:linear-gradient(100deg,#7E6128 0%,#B8924B 22%,#E9D49E 46%,#C49C55 62%,#8C6C2E 100%);
+--gold:#A8843F;--gold-d:#7E6128;--em:#520303;--em-d:#250101;--em-l:#520303;--sage:#FBF0EC;--foil:linear-gradient(100deg,#7E6128 0%,#B8924B 22%,#E9D49E 46%,#C49C55 62%,#8C6C2E 100%);
 --serif:"Oranienbaum","Times New Roman",serif;--logo:"Oranienbaum",serif;--sans:"Montserrat",system-ui,sans-serif;--body:"Open Sans",system-ui,sans-serif;--w:1180px;--gap:clamp(72px,10vw,140px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:light;-webkit-text-size-adjust:100%}
@@ -28,7 +28,7 @@ h2+p,h2+.lead{margin-top:22px}
 .rule span{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:16px 38px;border-radius:999px;
 background:var(--em);color:#F3E6C6;text-decoration:none;font:600 13px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;
-border:1px solid #B8924B;box-shadow:inset 0 0 0 1px rgba(233,212,158,.22),0 14px 34px -18px rgba(10,59,47,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+border:1px solid #B8924B;box-shadow:inset 0 0 0 1px rgba(233,212,158,.22),0 14px 34px -18px rgba(37,1,1,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
 .btn:hover{background-color:var(--em-d);transform:translateY(-2px);box-shadow:inset 0 0 0 1px rgba(233,212,158,.35),0 20px 40px -18px rgba(27,25,22,.6)}
 .btn.gold{background:var(--foil);color:var(--ink);border-color:#B8924B;background-size:160% 100%;background-position:0 0;transition:background-position .6s,transform .25s}
 .btn.gold:hover{background-position:100% 0}
@@ -49,7 +49,7 @@ nav .btn{min-height:44px;padding:10px 24px;font-size:11px}
 .hbg{position:absolute;inset:-6%;z-index:-3;background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCAKAAeADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwAoopa5zpCiiloAKWiigApaKKQwpaKKAClopaACiiloAKKWigBKWilpAFFFLQAlLRiigAopaKACilooASjFLijFACYoxS4oxQAlFLijFACUUtFADaKWigBKSnUlACUlLRQA2ilpKYCUlOpKBDaQ06mmgBppDTjSGgBppDSmkNMBppDTjTTQA00hpxppoAQ00040hoAaaSnGm0AJSGlooAvUUtFABS0UtACUtFLSGFFFLQAUUtFABS0UtACUtFLQAlLRiloATFLS4oxSATFLS4oxQAmKWlxRigBMUuKXFGKAExRinYoxQAmKMU7FGKAG4oxTsUYoAbijFOxSYoAbijFOxRigBuKTFPxSYoAbikxT8UmKAG4pMU7FGKAGYpMU/FJigBlFOIpKYDaQ06kIoEMNIacRSEUAMNIaeRTSKAGmmmnmmmmA00008000ANNIacaQ0AMNJTqSgBtFLRQBepaKWgBKWilpDEpaKWgBKWlooAKKWloASlopaAEpaWigAxRilxS4oATFLilxRikAmKXFLilxQA3FLilxS4oATFGKXFLigBMUYp2KMUAJijFLilxQA3FGKXFFADcUYp1JQAmKTFOooAbijFLRQA3FGKdSUANxSYp9JigBmKMU7FJigBhFIRT8UhFMBmKTFPIpMUAMIpCKeRTSKBDCKQinkU0igBhFIRTyKaRTAYRSGnEUhFADDSGnGkNADTSU40lADaSnUlAF6lpaKAEpaWikMSlpaKACilooAKWiloASlpaKAClxRS0AGKMUuKXFACYpcUuKMUgDFGKXFLigBMUuKXFGKAExS4pcUuKAG4pcUuKMUAJRS0UAJSUtJQAlBoooAKQ0UUAFFFFACUUtFACUlLRQA3FGKdSYoAbikIp2KTFADCKQinkUhFMBmKQinYpMUAMIpCKeRTSKAGEUhFPIppFAhhFNIp5FIRTAYRTTTzSGgBmKSnGkoAbRS0UAXqKWikMKKWigAopaKYBRS0tIBKWiloAKWiloAKMUtLQAmKXFLS4oATFLilxRikAYoxS4pcUAJilxS4pcUANxS4pcUYoASinUlACUlKaQ0AIaSlNNNABSUUlMAopKM0ALRSUUALRSZpaAFopKWkAUlLRQA2inUlADSKaRT8UhFADCKQinkU0imAwikIp5FNIoAYRSEU800igBhFNIp5ppoEMNIaeaaaYDDSU802gBtFLRQBeopaKBhRS0UAFLRS0AJS0tFIAopaWgBKWiloAKWilxQAUtFLigApcUUtIAxS4oxS4oATFLilxRigBKWloxQAlJTqaaAENNNONMNACGmmlNIaYCUlLSUAFFJRQAtFJRQAtFJS0ALQKSloAUUtIKUUAFJS0UgExSEU6kxQAwikIp5FNIpgMIpCKeRTTQAwikNPIppoAYaaaeaaaAGGmmnmmmmIaaaaeaaaAG0UtJQBfopaWgYlLRS0AJS0UtABRS0UgClopaAClopaAClopaACilpaAEp1FLSAMUuKKXFACYpaXFGKAEop1JQA2kNONNNADTTDTzTDQA0000ppDTASkpaSgAooooAKKKKACiiigBaWkpaAFFKKSlFAC0UtFIBKSnUUAMNIacRSEUwGEUhpxFIaAGGmmnmmmgBhppp5ppoAYaaaeaaaBDTTTTzTTTAbSU6koAv0UtFAwpaKWgBKWilpAFFLRQAUtFLQAUtFLQAUtFLQAUtFLQAUtApRSAKWiloAKWiloATFJTqSgBppppxppoAYaYaeaYaYDDTTTjTTQAGkpTSUAFFFFABRRRQAUUUUALS0lLQAtKKQUooAcKWkFOFIBKKWimA00008000ANNNNPNNNADDTTTzTTQAw0008000AMNIacaaaBDTTTTzTTTAbSU6koAv0UUtAwpaKKQBS0UtABRS0UAFLRS0AFLSUtAC0ooFKKAClopaAAUooFKKQC0tApaAEpaWigBKQ06kNADDTTTzTDQBGaYae1MNMBhpppxppoADSUGigAooooAKKKKACiiigBaWkpaAFFOFNFOFADhS0gpwoAKKWkoAQ0008000ANNNNPNNNADDTTTzTTQAw0008000AMNNNPNNNAhhpDTjTTTAaaKU0lAF+loopDClopaACloooAKWiloAKKWigApaKWgAp1JS0ALSiilFAAKUUClFACiloFLSAKMUtGKAEpDTqQ0AMNMNSGo2oAjaozUjUw0wIzTTTzTDQAhooNFABRRRQAUUUUAFFFFAC0tJSigBRThSCnCgBRThSCnCgAopaKAG0hp1IaAGmmmnGmmgBppppxppoAaaaacaaaAGmmmnGmmgBppppxpDTENpKWigC9S0UUhi0UUtABS0UtABS0lLQAUtFLQAUtFLQACloFKKAAU6kpRQAopRRS0gClopaACloooAKQ0tIaAGGmNUhpjUARNUZqVqjamBGaaaeaYaAENJS0lABRRRQAUUUUAFFFFAC0tJS0AOFOFNFOFADhThSCnCgApaKKAENIadTTQA00008000AMNNNONNNADDTTTzTTQA00004000ANNNNONIaYhppKWkoAv0tJSikAtFFLQMKWkpaAFpaSloAWiiloAKWilFAC0opBS0ALS0gpwoABS0UopAFOpKWgApaKKACkpaDQAw0xqkNMagCJqjapWqNqYERppp5phoAaaSlNIaACiiigAooooAKKKKAFpaSlFADhThTRThQA8U4U0U8UAFLRRQAlIadSGgBhppp5ppoAYaaacaaaAGGmmnmmmgBhpDTjTTQA000040hpiGmkpaSgC9SikpaQxaWkpaAFFKKQUooAUUCgUCgBRSikFKKAFFLSCnUAKKUUgpaAFpRSCnUAFLQKUUgFoopaACloooAKSloNADTTDTzTDQBG1RtUrVG1MCJqYakaozQA00hpTSUAJRRRQAUUUUAFFFFAC0opKUUAOFOFNFOFADxTxTBTxQAtLQKKACkNLSGgBpphp5ppoAYaaaeaYaAGGmmnmmmgBhpppxpDQA00004000CENJSmkpgXRS0lFIYtLSUtAC0tJS0ALS0lLQAtLSUUAOFKKQUooAcKUUgpRQA4UopBS0AKKWgUtABS0UtIApaSloAKSlpKAGmmtTjTDQAxqjapGqNqYEbUw09qYaAGGkpTSUAJRRRQAUUUUAFFFFAC0opBSigBRTxTBTxQA8U8UwU8UAOFLSCloAKQ0tIaAGmmmnmmGgBhppp5phoAYaaaeaaaAGGmmnGmmgBppppxpDQA00lKaSgRdoooFAxRS0gpRQAtLSClFAC0CkFKKAFFKKQUooAcKUU0U4UAOFKKQUooAcKcKaKcKAFFLQKUUAFLRS0gCiiigApppaaaAENMNOJqNjTAaxpjU5jUbGgBpphpxNMNACGkpTSUAJRRRQAUUUUAFFFFAAKUUgpRQA4U8UwU4UASCnioxTxQA8U4U0U6gApKWg0AMNNNPNNNADDTDTzTTQAw0w08000AMNNNONNNADTTTTjTTQA00lKaSgRcFLSUUDHUtNpaAFpaSlFAC0tJS0ALSikpaAFpwpopwoAUU4U0U4UAOFOFNFOFADhS0gpwoAKWiigAoopDSAQ00mlJphNMBGNRsacxqNjQAjGoyaUmmE0ABNMNKaaaACkpaSgAooooAKKKKACiiigApaSloAUU8UwU4UASCnioxUgoAeKcKaKcKAFpKWigBppppxppoAYaYakNMNADDTDTzTTQAw0w08000AMNIacaaaAGmm040hoEW6KSloGLS0lFADqKSloAWlpKWgBRSikpaAHClFNFOFADhThTRThQA4U4U0U4UAOFOFNFLQA6ikooAKQmgmmk0AITTGNKTUbGgBGNRsacxqMmgBCaaTQTTTQAGkopKACiiigAooooAKKKKACiiigApaSlFACinCmCnCgCQU8VGKkWgB4p4pgp4oAWigUUAIaaacaaaAGGmmnmmGgBhphp5ppoAYaYaeaYaAGmmmnGmmgBppDSmkNMRaopKWkAopRSUtAxaWkooAcKUU2loAcKUU2lFADhThTBThQA4U8UwU4UAPFOFMFPFADhS00UtAC0ZpM0hNAATTCaUmmE0AIxpjGhjTCaAEJphNKTTSaAENNNKaSgBKKKKACiiigAooooAKKKKACiiigAoFFFACinCminCgB4p61GKkWgCRacKYKeKAHClpBS0AIaaacaaaAGGmGnmmGgBhpppxppoAYaYaeaYaAGmmmnGmmgQ00hpTSGmBZoFJS0gFFLSUooGLS0lLQAopaSloAWlpBSigBRThTRSigB4pwpgp4oAcKcKaKcKAHUUlFAC5ppNBNNJoAQmmE0pNRsaAAmoyaUmmE0ABNNNBpKACkoooAKKKKACiiigAooooAKKKKACiiigAooooAWlFJSigB4p60wU9aAJBTxTFp4oAcKWkooADTTSmmmgBpphp5phoAYaaacaYaAGmmGnmmGgBppppxppoENNIaU0hpgWKUU2lpAOFLTaUUAOopBSigYtLSClFAC0opKWgBwpRTRThQA4U4U0U4UAOFOFNFLQA6ikooAQmmk0pphNACE1GTTiaYaAGk000pptACGiikoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFpRSUooAeKetMFPFAEi04U0U4UAOFLSUtACGmmnGmmgBpphpxphoAaaYaeaYaAGmmGnGmmgBppppxppoENNIaU0hpgT0tJS0gFpRSUooAUUopBSigYopRSClFAC0tIKWgBRThTRThQA4UopopwoAcKdTRS0ALmg0UlACGmGnGmGgBpqM080w0ANNNpTSUAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUALSikpRQA8U9aYKeKAHinimCnigB1FJS0AIaaacaaaAGmmGnGmmgBhpppxphoAaaaacaYaAGmmmnGmmgQhptKaSmBZoFFLSABSiigUAKKUUgpaBiilFJS0AKKUUlFADqUUgpRQA4UopopwoAcKWkFLQAtJRRQA00w080w0AMNMNPNNNADDSUppKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFpRSUooAeKeKYKeKAHinCmCnigB1FJRQAGmmlNIaAGmmGnGmmgBpphpxppoAaaYaeaYaAGmmmnGmmmIbSUtJSAs0tJS0ALQKKBQAopaSloGLRSUooAWlpKWgBaUUgpRQA4UopopwoAcKWmiloAdSUUUAIaYaeaYaAGmmGnmmGgBpptONNNACUUGigAooooAKKKKACiiigAooooAKKKKACiiigAoopaACnCkpRQA4U8U0U4UAOFOFIKUUAOopKKAA000pppoAQ0w04000ANNNNKaaaAGmmmnGmGgQhpppTTTTAQ0lKabQBapRSCikAopRSUtAxaWm0tAC0tJRQAtLSUtAC0opKUUAOFKKaKUUAOFOpopaAFopKM0ABpppTTTQA000040w0AIaaaU0hoAKSlpKACiiigAooooAKKKKACiiigAooooAKKKKAFFFFKKAFpRQKcKAFFOFIBThQAop1IKWgAoNFIaAENNNONNNADTTTSmmmgBDTDTjTTQA0000pppoEIaaaU000wENJSmkoAs0tJRSAWlpKWgYtLTaWgBaWkooAWlpKWgBaWkpaAFFOFNFLQA6jNJRmgB2aTNJmkzQApNITSE0hNAAaaaDSGgBDSUtJQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFLSUtAAKcKSnCgBRTgKQU4UAKBThSCnCgApaKKAA000ppDQAhpppTTTQAhphpxphoAQ000pppoEIaaaU000wENNNKaaaAEpKU0lAFmlptLSAWlpKKBjqKSigB1LTaWgBaWm0tADhSim0tADqWm0tAC0uabRmgBc0maTNGaAAmkJozSZoAKSikoAKSiigAooooAKKKKACiiigAooooAKKKKACiiigAFLSClFACinCkFOFADhThTRTxQAopwpBS0AFBopKAA000pppoAQ000pppoAQ000pppoENNNNONNNADTTTTjTTTAaaQ0pppoASig0lAFmikopDHUUlLQAtLTaWgBaWkooAdS02loAdRSUtAC0tJRQAtFJSUALSUUlABSUUUAFJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAApRQKBQA4U4U0U4UAOFPFMFOFADhS0gpaACg0UhoAQ000pppoAQ00040w0AIaaaU000AIaaaU000CENNNKaQ0wGmkNKaaaACkoooAnopKWkAtLTaWgY6ikpaAFpabS0ALS0lKKAFFLSUUAOopKWgAooooASkNLSGgApKWkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaBRQKAHCnCminCgBwpwpopwoAWlpKM0ALSGikNACGkNBpDQAhpppTTTQAhpppTTTQIQ000pppoAQ000ppppgIaQ0ppDQAlJRRQBNS02lpAOopKWgBaWm0tAx1FJS0ALS02loAdS02loAdS02loAWiiigBKKWkoASiiigBKKDRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUALQKKWgBRThTRThQAopwpopwoAWlpKKACkNFIaAA000pppoAQ000pppoAQ0004000CGmmmnGmmgBDTTSmmmmAhpDSmkoASkNLSUATUUlFADqWm0tADqKSikA6lptLQMdRSUUAOpabSigB1OpopRQAtLSUUALRRRQAlJS0hoAKSlpKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaWkpaAFFOFNFOFACinCmiloAWiiigApDRSGgBDTTSmkNAhDTTSmmmgBDTTSmmmgBDTTSmkNMBppDSmmmgBDSGlNIaAEpDS0lAEtLSUUALS0lFADqKSigB1LTaWkAtLTaWgB1KKbSigB4pRTBThQMdS00UtAC0tJRQAUUUUAJSUtFACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUALS0lLQAopRSUooAcKWm0tAC0UlFAgpDRSGgBDSGlNNNACGmmlNNNMBDTTSmkNACGmmlNNNACGkNKaaaAENIaU0hoASkpaSgRLRRRmgYtFJS0ALRSUtAC0tNpaAFpabS0AOpRTaUUgHCnCmCnCgBwpaaKWgY6lptLQAtFJRQAUUUlABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAtApKWgBRSikpaBC0tJRQA6kopKAFpppaaaAA000ppppgIaaaU0hoAQ000pppoAQ0hpTTTQAhpDSmmmgANNNKaQ0CEpKU0lAEtLSUUDFopKKAFpaSigBaWm0tAC0tNpaAHUoptKKAHCnCmCnCkA4UopopwoAdRSUtAxaKSigBaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKWkooAUUtJS0CFopKWgBaSikoAU000tIaAENNNKaQ0AIaaaU000wENIaDSGgBDSGg0hoAQ0hpTTTQAhpKU0hoEJSUtJQBLRSUtAwpaSigBaKSloAWikooAdRSUUAOpRTaWgBwpwpgpwoAcKcKYKcKQDqWm0tAC0tJRQMWiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClpKKBC0tJRQAtJRSUALSGikoAQ0hoNIaAENNNKaQ0wENNNKaaaAA000ppDQAhpDQaQ0CENIaU02gANJRRQBLRSUUALRmkpaBi0UlFAC0tJRQAtLSUUAOpabS0AOFKKaKUUAOFOFMFOFIBwpaaKWgB1LSUUALS0lKKBhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSUUCFpKKSgBaSkpKAA0hoNIaAENIaU000wENIaU000AIaQ0pppoADTTSmkNAhDSGg0lABSUUUASUUlFAC0tJRQMWikooAdRSUUAOopKKAHUtNpaAHClFNFKKAHilFNFKKAHCnCmCnCkA4UtNFOFAC0CgUUALRRRQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACkpaSgQUUUlABSUUlABSUUlAAaQ0UhpgBpppTTTQAGmmlNIaAENIaDSGgQhpDSmkNACGkopKACkoopgPopM0UgHUUlFAC0tNpaBi0tNpaAFpabS0ALS0lFADqUU2loAeKUU0UooAcKcKaKUUgHilFNFOFAC0tJS0ALRRRQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACkpaSgBKKKSgQhpKU000AFJQaSgApKKSmAGkNBpKAENIaWkoASkNBpDQIQ0hpTSGgBDSUGkNABSUGimA6ikopAOopKKAHUUlFAxaWkooAWlpKKAHUtNpaAFpaSloAcKUU0UooAeKUU0U4UgHilFNFOFADhS0gpaAFooFFAwooooAKKKKACiiigAooooAKKKKACiiigAooooAKSlpKAEpDS0hoENNIaU000ABptKaSgBKSlpKYCUhpaSgBDSUtNNAgpDRSGgBKSlNIaAENJSmmmmAUlBooAWikopAOopKWgBaWm0tAxaKSloAWikpaAFpabS0AOpabS0AOFKKaKUUAPFOFMFOFIB4p4pgpwoAeKUU0U4UAKKKBRQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACkpTSUAIaaacaaaBCGmmlNNNACGkNKabTAKSikoAKSlpKAEpKWkNAhDSUGkoAKaaU0hoAQ0lKaaaYBSUUGgApaSikAtLSUCgB1FJS0DFopKWgBaKSloAWikpaAFpabS0AOFKKaKcKAHCnimCnCgB4p4pgpwpAPFOFNFOFAAKWkFLQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKAA0lKaSgQhpppxppoAaaaacaYaYCGkNKabQAUlFJQAUlLSUCEpKWkNACGkNKabQAU2lNIaYCGkpTSGgBKSiigD/9k=) center/cover;filter:blur(10px) saturate(1.05);transform:scale(1.08);animation:kb 26s ease-in-out infinite alternate}
 .glow{position:absolute;z-index:-2;border-radius:50%;filter:blur(70px);opacity:.75;will-change:transform}
 .glow.a{width:46vw;height:46vw;left:-12vw;top:-14vw;background:radial-gradient(circle,#FFFFFF 0%,rgba(255,255,255,0) 70%);animation:fa 18s ease-in-out infinite alternate}
-.glow.b{width:34vw;height:34vw;right:4vw;bottom:-12vw;background:radial-gradient(circle,rgba(14,80,64,.45) 0%,rgba(14,80,64,0) 70%);animation:fb 22s ease-in-out infinite alternate}
+.glow.b{width:34vw;height:34vw;right:4vw;bottom:-12vw;background:radial-gradient(circle,rgba(82,3,3,.45) 0%,rgba(82,3,3,0) 70%);animation:fb 22s ease-in-out infinite alternate}
 .glow.c{width:26vw;height:26vw;right:30vw;top:8vh;background:radial-gradient(circle,rgba(233,212,158,.7) 0%,rgba(233,212,158,0) 70%);animation:fa 16s ease-in-out infinite alternate-reverse}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(251,248,242,.92) 0%,rgba(251,248,242,.6) 38%,rgba(251,248,242,0) 62%)}
 .hero .in{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:0 40px}
@@ -71,10 +71,10 @@ border:1px solid rgba(255,255,255,.7);border-radius:2px;box-shadow:0 40px 80px -
 @keyframes fadein{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.hbg,.glow,.her img,.glass{animation:none}}
 /* band */
-.band{background:radial-gradient(120% 140% at 50% 0%,#14614D 0%,var(--em) 45%,var(--em-d) 100%);color:#F1E9DA;text-align:center;padding-block:clamp(70px,9vw,120px)}
+.band{background:radial-gradient(120% 140% at 50% 0%,#520303 0%,var(--em) 45%,var(--em-d) 100%);color:#F1E9DA;text-align:center;padding-block:clamp(70px,9vw,120px)}
 .band .say{font:400 clamp(28px,3.4vw,48px)/1.25 var(--serif);max-width:24em;margin:28px auto 0;color:#F1E9DA}
 .band .say em{color:transparent;background:var(--foil);-webkit-background-clip:text;background-clip:text}
-.band .lead{color:#CFDCD3;margin:26px auto 0;max-width:34em}
+.band .lead{color:#FBF0EC;margin:26px auto 0;max-width:34em}
 /* grids */
 .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:start}
 .stick{position:sticky;top:110px}
@@ -140,7 +140,7 @@ border:1px solid rgba(255,255,255,.7);border-radius:2px;box-shadow:0 40px 80px -
 .quotes figcaption{margin-top:20px;font:600 11px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--em)}
 .disc{margin-top:22px;font-size:13px;color:var(--mute)}
 .vids{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
-.vids figure{background:#fff;border:1px solid var(--line);padding:10px;box-shadow:0 30px 60px -40px rgba(10,59,47,.45)}
+.vids figure{background:#fff;border:1px solid var(--line);padding:10px;box-shadow:0 30px 60px -40px rgba(37,1,1,.45)}
 .vids video{display:block;width:100%;height:auto;aspect-ratio:1280/622;background:var(--em-d)}
 .vids figcaption{padding:16px 8px 6px;font-size:14.5px;color:var(--mute)}
 .vids figcaption b{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--em);margin-right:6px}
@@ -212,8 +212,8 @@ body{font-size:16px}
 .modz{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px;counter-reset:m}
 .modz li{padding:36px 30px;background:#fff;border:1px solid var(--line);counter-increment:m;position:relative}
 .modz li::before{content:counter(m,decimal-leading-zero);display:block;font:400 34px/1 var(--serif);color:var(--gold);margin-bottom:18px}
-.modz li.main{grid-column:span 2;background:var(--em);border-color:var(--em);color:#EEF3EF}
-.modz li.main h3{color:#fff}.modz li.main p{color:#CFDCD3}.modz li.main::before{color:#E9D49E}
+.modz li.main{grid-column:span 2;background:var(--em);border-color:var(--em);color:#FBF0EC}
+.modz li.main h3{color:#fff}.modz li.main p{color:#FBF0EC}.modz li.main::before{color:#E9D49E}
 .modz h3{font-size:26px}.modz p{margin-top:12px;font-size:15.5px;color:var(--mute)}
 .comm{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
 .comm div{background:#fff;padding:28px 30px}
@@ -234,12 +234,12 @@ body{font-size:16px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.gf.busy .btn{opacity:.65;pointer-events:none}footer a{color:inherit}
 .modz li.bonus{grid-column:1/-1}.modz li.bonus::before{content:"+"}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"><style id="lux">/* ЛУКС кожа: същата посока като /dwa/ (нощно зелено, злато, слонова кост, Playfair) */
-:root{--paper:#FAF7F0;--ivory:#F4EEE2;--champ:#EFE6D3;--ink:#0B241C;--mute:#55675F;--line:#E6D6B2;
---gold:#8A6A2F;--gold-d:#6F5220;--em:#0D4839;--em-d:#051E17;--em-l:#1A5E4A;--sage:#E4F3EA;--night:#051E17;--mint:#8FE0B5;
+:root{--paper:#FAF7F0;--ivory:#F4EEE2;--champ:#EFE6D3;--ink:#250101;--mute:#801418;--line:#E6D6B2;
+--gold:#8A6A2F;--gold-d:#6F5220;--em:#520303;--em-d:#250101;--em-l:#520303;--sage:#FBF0EC;--night:#250101;--mint:#E9CB8C;
 --foil:linear-gradient(105deg,#9A7636 0%,#D9B873 22%,#FBEFCB 40%,#CDA45C 56%,#A47D3B 74%,#E6CB8D 100%);
 --foil-d:linear-gradient(105deg,#6F5220 0%,#9C7838 30%,#B8934C 46%,#8A6829 64%,#6F5220 100%);
---sh:0 10px 20px -8px rgba(3,20,15,.22),0 44px 70px -34px rgba(3,20,15,.32);
---serif:"Oranienbaum",serif;--logo:"Oranienbaum",serif;--sans:"Montserrat",sans-serif;--body:"Montserrat",sans-serif;--silk:url(/dwa/i/silk.webp)}
+--sh:0 10px 20px -8px rgba(37,1,1,.22),0 44px 70px -34px rgba(37,1,1,.32);
+--serif:"Oranienbaum",serif;--logo:"Oranienbaum",serif;--sans:"Montserrat",sans-serif;--body:"Montserrat",sans-serif;--silk:url(/w/fon.webp)}
 body{background:var(--paper);font:500 16.5px/1.8 var(--body)}
 ::selection{background:var(--em);color:#FBEFCB}
 h1,h2{letter-spacing:-.012em;line-height:1.14}
@@ -250,8 +250,8 @@ em{font-style:italic;color:transparent;background:var(--foil-d);-webkit-backgrou
 .lead{color:var(--ink)}
 /* бутони: правоъгълни, златно фолио */
 .btn{border-radius:0;background:var(--foil);background-size:220% 100%;background-position:12% 0;color:#1B1406;border:0;min-height:60px;font:600 13.5px/1.25 var(--sans);letter-spacing:.1em;
-box-shadow:0 18px 34px -14px rgba(0,8,6,.5);transition:background-position 1.1s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
-.btn:hover{background-color:transparent;background-position:88% 0;transform:translateY(-2px);box-shadow:0 22px 40px -14px rgba(0,8,6,.55)}
+box-shadow:0 18px 34px -14px rgba(37,1,1,.5);transition:background-position 1.1s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
+.btn:hover{background-color:transparent;background-position:88% 0;transform:translateY(-2px);box-shadow:0 22px 40px -14px rgba(37,1,1,.55)}
 .btn.gold{background:var(--foil);background-size:220% 100%;color:#1B1406}
 .ghost,.no{color:var(--gold-d)}
 /* меню */
@@ -262,19 +262,19 @@ nav:not(.on) .logo b{color:#F6F1E4}
 .hero{background:var(--night)}
 .hbg{background:var(--silk) center/cover!important;filter:none;opacity:.9}
 .glow.a,.glow.c{opacity:.22}.glow.b{opacity:.5}
-.hero::after{background:linear-gradient(90deg,rgba(5,30,23,.88) 0%,rgba(5,30,23,.55) 45%,rgba(5,30,23,.1) 75%)}
-.glass{background:rgba(5,30,23,.38);border:1px solid;border-image:var(--foil) 1;box-shadow:0 40px 90px -40px rgba(0,8,6,.8);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#F6F1E4}
-.glass h1{color:#F6F1E4}.glass .lead{color:#DCE7DF}.glass .brand{color:#D9B873}
+.hero::after{background:linear-gradient(90deg,rgba(37,1,1,.88) 0%,rgba(37,1,1,.55) 45%,rgba(37,1,1,.1) 75%)}
+.glass{background:rgba(37,1,1,.38);border:1px solid;border-image:var(--foil) 1;box-shadow:0 40px 90px -40px rgba(37,1,1,.8);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#F6F1E4}
+.glass h1{color:#F6F1E4}.glass .lead{color:#FBF0EC}.glass .brand{color:#D9B873}
 .glass em,.band em,.end em,.dark em{background-image:var(--foil)}
-.lang{color:#9FE6BF}
-.price .lang{color:var(--em);background:var(--sage);border-color:#CDE8D8}
-.her::before{content:"";position:absolute;left:8%;right:2%;top:3%;bottom:0;background:linear-gradient(160deg,#D6F5E4 0%,var(--mint) 46%,#5DB38A 100%);box-shadow:0 20px 30px -10px rgba(0,8,6,.5),0 80px 110px -30px rgba(0,8,6,.75);z-index:-1}
+.lang{color:#E9CB8C}
+.price .lang{color:var(--em);background:var(--sage);border-color:#FBF0EC}
+.her::before{content:"";position:absolute;left:8%;right:2%;top:3%;bottom:0;background:linear-gradient(160deg,#FBF0EC 0%,var(--mint) 46%,#801418 100%);box-shadow:0 20px 30px -10px rgba(37,1,1,.5),0 80px 110px -30px rgba(37,1,1,.75);z-index:-1}
 .her::after{content:"";position:absolute;left:0;right:10%;top:8%;bottom:8%;border:1px solid;border-image:var(--foil) 1;z-index:-1;pointer-events:none}
-.her img{-webkit-mask-image:none;mask-image:none;filter:drop-shadow(-18px 22px 22px rgba(3,20,15,.4))}
+.her img{-webkit-mask-image:none;mask-image:none;filter:drop-shadow(-18px 22px 22px rgba(37,1,1,.4))}
 .her{isolation:isolate}
 /* ленти и край: коприна */
-.band,.end{background:linear-gradient(90deg,rgba(5,30,23,.9) 0%,rgba(5,30,23,.65) 50%,rgba(5,30,23,.45) 100%),var(--silk) center/cover #06281F;color:#F6F1E4}
-.band .say,.end h2,.end .sign{color:#F6F1E4}.band .lead,.end .lead,.end p{color:#DCE7DF}
+.band,.end{background:linear-gradient(90deg,rgba(37,1,1,.9) 0%,rgba(37,1,1,.65) 50%,rgba(37,1,1,.45) 100%),var(--silk) center/cover #250101;color:#F6F1E4}
+.band .say,.end h2,.end .sign{color:#F6F1E4}.band .lead,.end .lead,.end p{color:#FBF0EC}
 .end .kick,.band .kick{color:#D9B873}
 .ivory{background:var(--ivory)}
 /* карти: бели, с вътрешна златна линия и дълбока сянка */
@@ -284,11 +284,11 @@ nav:not(.on) .logo b{color:#F6F1E4}
 .truths li{border-top:0}
 .truths li::before,.modz li::before{background:var(--foil-d);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--serif)}
 .paths b,.comm b,.dirs i{color:var(--em);font-family:var(--serif)}
-.vs div:last-child{background:var(--em);color:#EEF3EF}.vs div:last-child h3{color:#F6F1E4}.vs div:last-child::before{border-color:rgba(217,184,115,.45)}
+.vs div:last-child{background:var(--em);color:#FBF0EC}.vs div:last-child h3{color:#F6F1E4}.vs div:last-child::before{border-color:rgba(217,184,115,.45)}
 .vs div:last-child em{background-image:var(--foil)}
-.modz li.main{background:linear-gradient(90deg,rgba(5,30,23,.88),rgba(5,30,23,.6)),var(--silk) center/cover #06281F}
+.modz li.main{background:linear-gradient(90deg,rgba(37,1,1,.88),rgba(37,1,1,.6)),var(--silk) center/cover #250101}
 .modz li.main::after{border-color:rgba(217,184,115,.45)}.modz li.main::before{background:var(--foil);-webkit-background-clip:text;background-clip:text}
-.mk label{border-radius:0;border-color:var(--line);box-shadow:0 8px 18px -12px rgba(3,20,15,.2)}
+.mk label{border-radius:0;border-color:var(--line);box-shadow:0 8px 18px -12px rgba(37,1,1,.2)}
 .mk label:has(input:checked){border-color:#B8934C;background:#FBF6EA}
 .mk input{border-color:var(--gold)}.mk input::after{background:var(--foil)}
 .steps li{border-top:1px solid;border-image:var(--foil) 1}
@@ -312,26 +312,26 @@ nav:not(.on) .logo b{color:#F6F1E4}
 .gf input[type=email]:focus{outline-color:#B8934C}
 .gf .ok input{border-color:var(--gold)}.gf .ok input:checked{background-color:var(--em)}
 /* долу */
-footer{background:var(--night);color:#AFC2B8;border-top:1px solid rgba(217,184,115,.3)}
+footer{background:var(--night);color:#E9CB8C;border-top:1px solid rgba(217,184,115,.3)}
 footer a{color:#D9B873}
 .rule span{background:linear-gradient(90deg,transparent,#C9A35B,transparent)}
 .dia{fill:#B8934C}
 @media (max-width:960px){
-.hero::after{background:linear-gradient(180deg,rgba(5,30,23,.15) 30%,rgba(5,30,23,.9) 62%)}
+.hero::after{background:linear-gradient(180deg,rgba(37,1,1,.15) 30%,rgba(37,1,1,.9) 62%)}
 .her::before{left:6%;right:6%;top:3%}.her::after{left:2%;right:2%;top:6%;bottom:6%}
 .frame::before{inset:-14px 14px 14px -14px}
 }
 @media (max-width:640px){.btn{letter-spacing:.08em}}
 /* първата секция на простите страници: тъмна коприна */
-main>section.simple:first-child{background:linear-gradient(90deg,rgba(5,30,23,.92) 0%,rgba(5,30,23,.7) 50%,rgba(5,30,23,.5) 100%),var(--silk) center/cover #06281F;color:#F6F1E4;padding-bottom:clamp(80px,9vw,130px)}
+main>section.simple:first-child{background:linear-gradient(90deg,rgba(37,1,1,.92) 0%,rgba(37,1,1,.7) 50%,rgba(37,1,1,.5) 100%),var(--silk) center/cover #250101;color:#F6F1E4;padding-bottom:clamp(80px,9vw,130px)}
 main>section.simple:first-child h1,main>section.simple:first-child h2,main>section.simple:first-child h3{color:#F6F1E4}
-main>section.simple:first-child .lead,main>section.simple:first-child p{color:#DCE7DF}
+main>section.simple:first-child .lead,main>section.simple:first-child p{color:#FBF0EC}
 main>section.simple:first-child em{background-image:var(--foil)}
 main>section.simple:first-child .gift{color:transparent!important;background:var(--foil);-webkit-background-clip:text;background-clip:text}
 main>section.simple:first-child .thx a,main>section.simple:first-child a:not(.btn){color:#D9B873!important}
 main>section.simple:first-child .gf label span,main>section.simple:first-child .step,main>section.simple:first-child .kick{color:#D9B873}
-main>section.simple:first-child .thx{color:#AFC2B8!important}
-main>section.simple:first-child .note,main>section.simple:first-child .no{color:#AFC2B8}
+main>section.simple:first-child .thx{color:#E9CB8C!important}
+main>section.simple:first-child .note,main>section.simple:first-child .no{color:#E9CB8C}
 main>section.simple:first-child .gf input[type=email]{border-color:#B8934C}
 main>section.simple:first-child .offer,main>section.simple:first-child .next2{color:var(--ink)}
 main>section.simple:first-child .offer p,main>section.simple:first-child .next2 p{color:var(--mute)}
@@ -340,7 +340,7 @@ main>section.simple:first-child .offer em,main>section.simple:first-child .next2
 main>section.simple:first-child .offer a:not(.btn),main>section.simple:first-child .next2 a:not(.btn){color:var(--gold-d)!important}
 /* „Ти си в списъка“ (академия) */
 .hero em{background-image:var(--foil)}
-.hero.ty .say{background:linear-gradient(90deg,rgba(5,30,23,.9) 0%,rgba(5,30,23,.6) 100%),var(--silk) center/cover #06281F}
+.hero.ty .say{background:linear-gradient(90deg,rgba(37,1,1,.9) 0%,rgba(37,1,1,.6) 100%),var(--silk) center/cover #250101}
 .hero.ty .door{border-left:1px solid #C9A35B}
 .hero.ty .lead b{color:#D9B873}
 main>section.simple:first-child .dl a{color:var(--ink)!important;background:#fff}
@@ -366,90 +366,49 @@ nav .btn{border-radius:14px}
 .offer .covers img{border-radius:8px}
 .modz li.bonus{display:block;max-width:none;padding:38px 34px;border:0}
 .modz li.bonus::before{position:static;inset:auto;border:0;border-radius:0;margin-bottom:10px}
-</style><link href="https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap" rel="stylesheet"><style id="rose">/* РОЗОВА ПРОБА: светлорозова коприна + злато, като кориците на академията */
-:root{--paper:#FFFBFB;--ivory:#FBF1F3;--champ:#F6E3E8;--ink:#42272D;--mute:#76575E;--line:#EBD2C6;--gold:#8A6426;--gold-d:#74521B;--em:#74521B;--em-d:#5C3F12;--em-l:#A67A32;--sage:#FBEDF0;--night:#F1D6DD;--mint:#F1D3DB;
---foil:linear-gradient(105deg,#A47B35 0%,#D9B873 22%,#FBEFCB 40%,#CDA45C 56%,#A98040 74%,#E6CB8D 100%);
---foil-d:linear-gradient(105deg,#7A5518 0%,#A67A30 28%,#B78D42 44%,#8F6622 66%,#75510F 100%);
---sh:0 8px 18px -10px rgba(120,62,76,.22),0 40px 64px -34px rgba(120,62,76,.34);
---serif:"Oranienbaum",serif;--logo:"Oranienbaum",serif;--it:"Oranienbaum",serif;--silk:url(/rozi/silk.webp)}
-body{color:var(--ink)}::selection{background:#EBC3CE;color:#42272D}
-h1,h2{color:transparent;background:var(--foil-d);-webkit-background-clip:text;background-clip:text;text-transform:uppercase;letter-spacing:.012em;line-height:1.12;padding-bottom:.08em}
-h1{font-size:clamp(36px,4.3vw,62px)}h2{font-size:clamp(31px,3.6vw,50px)}
-h1 em,h2 em,h3 em,.say em{font-family:var(--it);font-style:italic;font-weight:600;text-transform:none;letter-spacing:0;font-size:1.14em;line-height:1}
-h3{color:var(--ink)}.lead{color:var(--ink)}
-em,.hero em,.band em,.end em,.dark em,.glass em{background-image:var(--foil-d)}
-.btn,.btn.gold{color:#3A2408;box-shadow:0 16px 30px -14px rgba(130,84,40,.55)}
-.btn:hover{box-shadow:0 20px 36px -14px rgba(130,84,40,.6)}
-:focus-visible{outline:2px solid #8A6426;outline-offset:3px}
-nav.on{background:rgba(255,248,249,.93)}
-.logo b,nav:not(.on) .logo b{color:var(--gold-d)}
-.hero{background:#F3DCE2}
-.hbg{inset:0;background:url(/rozi/door.webp) 50% 60%/cover!important;transform:none;animation:none;opacity:1;filter:none}
-.glow{display:none}
-.hero::after{background:linear-gradient(90deg,#F4DFE4 0%,rgba(243,220,226,.97) 36%,rgba(243,220,226,.55) 50%,rgba(243,220,226,0) 63%)}
-.hero .in{grid-template-columns:1.12fr .88fr}
-.glass{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 0 40px;color:var(--ink)}
-.glass h1{color:transparent}.glass .lead{color:var(--ink)}.glass .brand{color:var(--gold-d);font:600 13px/1 var(--sans);letter-spacing:.3em}
-.glass .brand::before{content:"";display:block;width:54px;height:34px;margin-bottom:18px;background:url(/rozi/crown.png) left center/contain no-repeat}
-.lang{color:var(--gold-d)}
-.price .lang{color:var(--gold-d);background:var(--sage);border-color:var(--line)}
-.her{height:min(88svh,820px);justify-self:end;margin-right:-30px}
-.her::before,.her::after{display:none}
-.her img{animation:fadein 1.4s ease both;filter:drop-shadow(-10px 14px 26px rgba(110,58,66,.3))}
-.band,.end{background:var(--silk) center/cover #F1D6DD;color:var(--ink)}
-.band .say{color:var(--ink)}.band .lead,.end .lead,.end p{color:var(--ink)}
-.end h2,.end .sign{color:transparent}.end .kick,.band .kick{color:var(--gold-d)}
-.glass,.sign{color:var(--ink)}
-.modz{gap:26px}
-.modz li{padding:0 0 30px;overflow:hidden}
-.modz li>img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:30% 50%}
-.modz li h3,.modz li p{margin-inline:28px}.modz li h3{font-size:25px}
-.modz li::before{position:relative;margin:0 28px 10px;width:max-content;font-size:32px;order:1}
-.modz li{display:flex;flex-direction:column}.modz li>img{order:0;margin-bottom:22px}.modz li h3{order:2}.modz li p{order:3}
-.modz li::after{display:none}
-.modz li.main,.modz li.bonus{display:flex;padding:44px 40px;min-height:300px;justify-content:center;background:linear-gradient(90deg,#F6E3E8 0%,rgba(246,227,232,.96) 42%,rgba(246,227,232,.1) 72%),url(/rozi/m13.webp) 100% 45%/auto 190%;color:var(--ink)}
-.modz li.main h3{color:var(--ink);font-size:32px;max-width:15em}.modz li.main p{color:var(--ink);max-width:27em}.modz li.main h3,.modz li.main p{margin-inline:0}
-.modz li.bonus::before{margin-inline:0;background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
-.vs div:last-child{background:var(--silk) center/cover #F1D6DD;color:var(--ink)}.vs div:last-child h3{color:var(--ink)}.vs div:last-child em{background-image:var(--foil-d)}
-.mk label:has(input:checked){background:#FBEDF0}.mk label{box-shadow:0 8px 18px -12px rgba(120,62,76,.25)}
-.gf .ok input:checked{background-color:#8A6426}
-footer{background:#F1D6DD;color:#6B4A52;border-top:1px solid #DDB9A0}footer a{color:#6B4A14}
-.frame img{object-position:50% 22%}
-@media (max-width:960px){
-.hbg{background-position:30% 0!important;background-size:auto 640px!important;background-repeat:no-repeat!important}
-.hero::after{background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 300px,#F3DCE2 610px)}
-.hero .in{grid-template-columns:1fr}
-.her{justify-self:center;margin:74px 0 0;height:min(112vw,520px)}
-.her img{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
-.glass{margin-top:-58px;padding:0 0 56px}
-}
-@media (max-width:640px){
-.modz li.main,.modz li.bonus{padding:190px 26px 30px;background:linear-gradient(180deg,rgba(246,227,232,0) 90px,#F6E3E8 185px),url(/rozi/m13.webp) 50% 0/auto 230px no-repeat #F6E3E8}
-.glass .brand{font-size:12px}
-}
-.band .say em{background-image:var(--foil-d)}
-.say em,.band .say em{font-size:1.12em}
-.modz li.main.bonus::before{background:var(--foil-d);-webkit-background-clip:text;background-clip:text}
-@media (min-width:641px){.modz li.main.bonus{background:linear-gradient(90deg,#F6E3E8 0%,#F6E3E8 35%,rgba(246,227,232,.75) 44%,rgba(246,227,232,0) 62%),url(/rozi/m13.webp) 100% 62%/66% auto no-repeat #F6E3E8}}
-@media (max-width:960px){.her img{-webkit-mask-image:none;mask-image:none}
-.her::after{content:"";display:block;position:absolute;z-index:2;left:-50vw;right:-50vw;top:auto;bottom:-2px;height:34%;border:0;border-radius:0;padding:0;-webkit-mask:none;mask:none;background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,.75) 62%,#F3DCE2 100%)}
-.hero::after{background:linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 330px,#F3DCE2 min(calc(112vw + 74px),594px))}}
-.vs div:last-child h3 em{background:none;color:var(--gold-d)}
-@media (max-width:960px){.hero::after{background:linear-gradient(180deg,rgba(255,246,248,.85) 0,rgba(255,246,248,0) 120px),linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 330px,#F3DCE2 min(calc(112vw + 74px),594px))}}
-@media (max-width:640px){.modz li.main.bonus{background:linear-gradient(180deg,rgba(246,227,232,0) 90px,#F6E3E8 185px),url(/rozi/m13.webp) 50% 0/max(100%,410px) auto no-repeat #F6E3E8}}
-@media (max-width:960px){.her img{filter:none}}
-</style><style>.hbg{background:url(/rozi/h_ak.webp) 100% 60%/cover!important}.hero::after{background:linear-gradient(90deg,#F4DFE4 0%,rgba(243,220,226,.985) 41%,rgba(243,220,226,.55) 47%,rgba(243,220,226,0) 54%)}@media(max-width:960px){.hbg{background:url(/rozi/h_ak_m.webp) 22% 0/auto 640px no-repeat!important}.hero::after{background:linear-gradient(180deg,rgba(255,246,248,.85) 0,rgba(255,246,248,0) 120px),linear-gradient(180deg,rgba(243,220,226,0) 0,rgba(243,220,226,0) 330px,#F3DCE2 min(calc(112vw + 74px),594px))}}</style><style id="tamno">
-</style><style id="edin-shrift">:root,body{--serif:"Oranienbaum","Times New Roman",serif!important;--it:"Oranienbaum","Times New Roman",serif!important;--logo:"Oranienbaum","Times New Roman",serif!important}
-h1 em,h2 em,h3 em,.say em{font-family:"Oranienbaum","Times New Roman",serif!important;font-style:normal!important;font-weight:400!important;font-size:1em!important;line-height:inherit!important;letter-spacing:inherit!important;text-transform:inherit!important}</style>
-</head><body lang="und"><nav id="nav"><div class="in"><a class="logo" href="#top"><img src="data:image/png;base64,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" width="43" height="30" alt=""><b>Femme Abundance</b></a><a class="btn" href="#join">Запиши се</a></div></nav><main><section class="hero" id="top"><div class="hbg" aria-hidden="true"></div><div class="glow a" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div><div class="glow c" aria-hidden="true"></div>
+</style><link href="https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="cherveno">:root,body{--serif:"Playfair Display",Georgia,serif!important;--it:"Playfair Display",Georgia,serif!important;--logo:"Playfair Display",Georgia,serif!important;--rk:"Great Vibes",cursive;--red:#A80C1C}
+h1,h2,h3{font-family:var(--serif)!important;font-weight:400!important}
+h1,h2{text-transform:uppercase;letter-spacing:.005em;line-height:1.12}
+h1 em,h2 em,h3 em,.say em{font-family:var(--rk)!important;font-style:normal!important;font-weight:400!important;font-size:1.28em!important;line-height:.86!important;letter-spacing:0!important;text-transform:none!important;color:var(--red)!important;background:none!important;-webkit-text-fill-color:var(--red);display:inline-block;padding:.06em .08em 0 .02em;margin:0;filter:none!important}
+.hero h1 em,.band em,.end em,.dark em{color:#EFD08F!important;-webkit-text-fill-color:#EFD08F}
+body{font-variant-numeric:lining-nums}
+.mute,.val,.price .mute,.price .val,.covers small,.bump small,.bump p,.price small,figcaption small{color:#6A5754!important}
+.hero .mute,.band .mute,.end .mute{color:#F1E3D2!important}
+.hero h1{line-height:1.12}
+.glass{background:none!important;box-shadow:none!important;border:0!important;padding-left:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.glass::before,.glass::after{display:none!important}
+.her::before,.her::after{display:none!important}
+.her img{filter:drop-shadow(0 30px 50px rgba(20,0,0,.6))!important}
+.x::before{content:"";position:absolute;right:4%;top:6%;width:46%;height:92%;background:radial-gradient(closest-side,rgba(190,40,36,.5),rgba(120,12,14,0));z-index:-1}
+.peek img{filter:none}
+@media(max-width:900px){.her{margin-bottom:0!important}.hero .in{gap:0!important}.hero .glass{position:relative;z-index:2;margin-top:0!important;padding-top:22px!important}.her img{-webkit-mask-image:linear-gradient(#000 78%,transparent 99%)!important;mask-image:linear-gradient(#000 78%,transparent 99%)!important}.covers>:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 10px)}}
+.glow{display:none!important}
+.hero h1,.silk h2,.band h2,.end h2{color:#FBF3E4!important;background:none!important;-webkit-text-fill-color:#FBF3E4}
+h1,h2{font-weight:500!important}
+.her img,.ali,.a2{filter:none!important}
+.silk h2 em,.silk .say em{color:#EFD08F!important;-webkit-text-fill-color:#EFD08F}
+.hero .pan,.hero .mono,.hero .fr,.ps .pan,.ps .fr{display:none!important}
+body>main .silk{background-color:#240101!important}
+.day h2 em,.day .say em,.mo h2 em,.sheet h2 em,.pg>*:not(.ps) h2 em,.pg>*:not(.ps) em{color:#A80C1C!important;-webkit-text-fill-color:#A80C1C!important}
+.pg>*:not(.ps) h2{color:#1F1414!important;-webkit-text-fill-color:#1F1414!important}
+.tw .b em,.tw .b p em{color:#EFD08F!important;-webkit-text-fill-color:#EFD08F!important;background:none!important}
+.simple h1 em{color:#EFD08F!important;-webkit-text-fill-color:#EFD08F!important}
+h3 em{color:#EFD08F!important;-webkit-text-fill-color:#EFD08F!important}
+:root,body{--mute:#4A3835!important;--sage:#F6EFE3!important}
+nav.on{background:rgba(250,246,238,.96)!important}
+.simple .offer h2{color:#1F1414!important;-webkit-text-fill-color:#1F1414!important}.simple .offer h2 em{color:#A80C1C!important;-webkit-text-fill-color:#A80C1C!important}
+.simple .offer p{color:#4A3835}
+.kick{color:#74521B!important}.hero .kick,.band .kick,.simple>.in>.kick,.simple>.in>div:not(.offer)>.kick{color:#EFD08F!important}
+@media(max-width:900px){.covers>:last-child:nth-child(odd){grid-column:auto!important;justify-self:auto!important;width:auto!important}}
+</style></head><body lang="und"><nav id="nav"><div class="in"><a class="logo" href="#top"><img src="data:image/png;base64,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" width="43" height="30" alt=""><b>Femme Abundance</b></a><a class="btn" href="#join">Запиши се</a></div></nav><main><section class="hero" id="top"><div class="hbg" aria-hidden="true"></div><div class="glow a" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div><div class="glow c" aria-hidden="true"></div>
 <div class="in"><div class="glass">
 <p class="brand">Скоро отваря</p><h1>Знанията ти струват повече, <em>отколкото си мислиш.</em></h1>
 <p class="lead">Подготвям академия, в която ще те преведа стъпка по стъпка от първата идея до първия ти дигитален продукт. До работата си, в свое темпо, с жени до теб. Запиши се сега и ще влезеш сред първите, на по-ниска цена.</p>
 <a class="btn" href="#join">Запиши се в списъка</a><p class="lang">Безплатно е и не те задължава с нищо.</p></div>
-<div class="her"><img src="/rozi/ali.webp" width="661" height="797" fetchpriority="high" alt="Али, Александрина Петкова, в бяла рокля"></div></div></section><section class="band"><div class="in"><div class="rule" aria-hidden="true"><span></span><svg class="dia" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6Z"/></svg><span></span></div><p class="say">Не ти липсва талант. Липсва ти пътят, <em>а него мога да ти покажа.</em></p></div></section><section><div class="in g"><div class="stick rv"><h2>Разпознаваш <em>ли се?</em></h2>
+<div class="her"><img src="/r/ali.webp" width="661" height="797" fetchpriority="high" alt="Али, усмихната"></div></div></section><section class="band"><div class="in"><div class="rule" aria-hidden="true"><span></span><svg class="dia" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6Z"/></svg><span></span></div><p class="say">Не ти липсва талант. Липсва ти пътят, <em>а него мога да ти покажа.</em></p></div></section><section><div class="in g"><div class="stick rv"><h2>Разпознаваш <em>ли се?</em></h2>
 <p class="mute">Отбележи тези, които са за теб.</p></div>
 <div class="rv"><div class="mk"><label><input type="checkbox"><span>Работиш на заплата и мечтаеш за нещо свое до нея.</span></label><label><input type="checkbox"><span>Заплатата идва и само след дни вече я няма.</span></label><label><input type="checkbox"><span>Имаш идеи, но не знаеш с коя и откъде да започнеш.</span></label><label><input type="checkbox"><span>Социалните мрежи, AI и всички тези програми ти звучат като чужд език.</span></label><label><input type="checkbox"><span>Чудиш се какво свое занимание да започнеш до работата си.</span></label><label><input type="checkbox"><span>Искаш да се покажеш онлайн, но те е страх, че познатите ти ще се смеят.</span></label><label><input type="checkbox"><span>Знаеш много, но си казваш: „Коя съм аз, че да уча другите?“</span></label><label><input type="checkbox"><span>Тайно мечтаеш един ден да оставиш работата и да живееш от нещо свое.</span></label></div>
-<p class="say">Ако кимаш, проблемът не си ти. Просто досега никой не ти е показал първите стъпки. Аз мога.</p></div></div></section><section class="half ivory"><div class="in"><figure class="frame rv"><img width="1000" height="1300" src="/rozi/p_tablet.webp" loading="lazy" alt="Али в копринена рокля, усмихната"></figure>
+<p class="say">Ако кимаш, проблемът не си ти. Просто досега никой не ти е показал първите стъпки. Аз мога.</p></div></div></section><section class="half ivory"><div class="in"><figure class="frame rv"><img width="1000" height="1300" src="/r/krem.webp" loading="lazy" alt="Али, усмихната"></figure>
 <div class="rv"><h2>Няколко крачки <em>пред теб</em></h2>
 <p>Казвам се Али. Преди време, в друга ниша, създадох първия си дигитален продукт: онлайн курс. Пуснах го в продажба, без да знам дали някой ще го купи.</p>
 <p>И хората го купиха. Повярваха ми, платиха ми и ми се довериха. Това бяха първите пари, които изкарах сама, от нещо изцяло мое. Това чувство не се забравя.</p>
@@ -457,7 +416,7 @@ h1 em,h2 em,h3 em,.say em{font-family:"Oranienbaum","Times New Roman",serif!impo
 <p>Сега искам да ти дам всичко това. Подредено, обяснено с прости думи и направено за жена, която работи и започва от нулата.</p>
 <p class="lead">Аз вече направих първите крачки. Сега искам да ти подам ръка за твоите.</p></div></div></section><section class="ivory" id="inside"><div class="in"><div class="rv" style="max-width:760px"><h2>Какво подготвям <em>за теб</em></h2>
 <p class="lead">Дванадесет модула, които ще те водят от първата идея до първите ти продажби. Някои уроци вече снимам, други още подреждам. Докато ги правя, ще ти пиша за всеки от тях.</p></div>
-<ol class="modz rv"><li><img src="/rozi/t01.webp" alt="" width="760" height="475" loading="lazy"><h3>Старт, нагласа и женската страна</h3><p>Ще разбереш защо искаш това, как да учиш спокойно и как да минеш през страховете, които те спират.</p></li><li><img src="/rozi/t02.webp" alt="" width="760" height="475" loading="lazy"><h3>Какво да продавам и на кого</h3><p>Ще откриеш хората, които вече търсят решение, и ще провериш идеята си, преди да вложиш месеци труд.</p></li><li><img src="/rozi/t03.webp" alt="" width="760" height="475" loading="lazy"><h3>Твоят продукт и офертата</h3><p>Ще създадеш свой продукт, ще му сложиш правилната цена и ще подредиш офертите си.</p></li><li><img src="/rozi/t04.webp" alt="" width="760" height="475" loading="lazy"><h3>Instagram и съдържание</h3><p>Ще направиш профил, който привлича правилните хора, и видеа, които се гледат.</p></li><li><img src="/rozi/t05.webp" alt="" width="760" height="475" loading="lazy"><h3>AI, Canva, CapCut и инструменти</h3><p>Ще се научиш да ползваш AI и програмите за дизайн и видео като свой екип, за да си спестиш време.</p></li><li><img src="/rozi/t06.webp" alt="" width="760" height="475" loading="lazy"><h3>Продажбена страница и текстове</h3><p>Ще напишеш страница, която обяснява ясно какво продаваш, с думите на твоите клиенти.</p></li><li><img src="/rozi/t07.webp" alt="" width="760" height="475" loading="lazy"><h3>Сайт, магазин и път до покупката</h3><p>Ще направиш свой сайт или магазин, ще подредиш пътя на клиента от първото видео до покупката и ще свържеш плащанията.</p></li><li><img src="/rozi/t08.webp" alt="" width="760" height="475" loading="lazy"><h3>Продажби</h3><p>Ще се научиш да продаваш естествено и без натиск: в сторита, в лични съобщения, на живо и по имейл.</p></li><li><img src="/rozi/t09.webp" alt="" width="760" height="475" loading="lazy"><h3>Реклами</h3><p>Ще настроиш реклами в Instagram и Facebook, ще тестваш с малък бюджет и ще разбираш цифрите спокойно.</p></li><li><img src="/rozi/t10.webp" alt="" width="760" height="475" loading="lazy"><h3>Пускане, промоции и повторни клиенти</h3><p>Ще пуснеш продукта си подготвена, с честни промоции и с грижа, заради която клиентите се връщат.</p></li><li><img src="/rozi/t11.webp" alt="" width="760" height="475" loading="lazy"><h3>Личен бранд и растеж</h3><p>Ще изградиш име, на което хората вярват, и ще видиш как да добавиш още източници на доход.</p></li><li><img src="/rozi/t12.webp" alt="" width="760" height="475" loading="lazy"><h3>Бизнес основи и системи</h3><p>Ще подредиш документите, парите и времето си, за да расте всичко спокойно.</p></li><li class="main bonus"><h3>Бонус: женска енергия и манифестиране</h3><p>За увереността, емоциите и мечтите ти. Защото е трудно да правиш нещо свое, когато си изтощена.</p></li></ol></div></section><section><div class="in g"><div class="stick rv"><h2>Ще вървим <em>заедно</em></h2>
+<ol class="modz rv"><li><img src="/r/t01.webp" alt="" width="760" height="475" loading="lazy"><h3>Старт, нагласа и женската страна</h3><p>Ще разбереш защо искаш това, как да учиш спокойно и как да минеш през страховете, които те спират.</p></li><li><img src="/r/t02.webp" alt="" width="760" height="475" loading="lazy"><h3>Какво да продавам и на кого</h3><p>Ще откриеш хората, които вече търсят решение, и ще провериш идеята си, преди да вложиш месеци труд.</p></li><li><img src="/r/t03.webp" alt="" width="760" height="475" loading="lazy"><h3>Твоят продукт и офертата</h3><p>Ще създадеш свой продукт, ще му сложиш правилната цена и ще подредиш офертите си.</p></li><li><img src="/r/t04.webp" alt="" width="760" height="475" loading="lazy"><h3>Instagram и съдържание</h3><p>Ще направиш профил, който привлича правилните хора, и видеа, които се гледат.</p></li><li><img src="/r/t05.webp" alt="" width="760" height="475" loading="lazy"><h3>AI, Canva, CapCut и инструменти</h3><p>Ще се научиш да ползваш AI и програмите за дизайн и видео като свой екип, за да си спестиш време.</p></li><li><img src="/r/t06.webp" alt="" width="760" height="475" loading="lazy"><h3>Продажбена страница и текстове</h3><p>Ще напишеш страница, която обяснява ясно какво продаваш, с думите на твоите клиенти.</p></li><li><img src="/r/t07.webp" alt="" width="760" height="475" loading="lazy"><h3>Сайт, магазин и път до покупката</h3><p>Ще направиш свой сайт или магазин, ще подредиш пътя на клиента от първото видео до покупката и ще свържеш плащанията.</p></li><li><img src="/r/t08.webp" alt="" width="760" height="475" loading="lazy"><h3>Продажби</h3><p>Ще се научиш да продаваш естествено и без натиск: в сторита, в лични съобщения, на живо и по имейл.</p></li><li><img src="/r/t09.webp" alt="" width="760" height="475" loading="lazy"><h3>Реклами</h3><p>Ще настроиш реклами в Instagram и Facebook, ще тестваш с малък бюджет и ще разбираш цифрите спокойно.</p></li><li><img src="/r/t10.webp" alt="" width="760" height="475" loading="lazy"><h3>Пускане, промоции и повторни клиенти</h3><p>Ще пуснеш продукта си подготвена, с честни промоции и с грижа, заради която клиентите се връщат.</p></li><li><img src="/r/t11.webp" alt="" width="760" height="475" loading="lazy"><h3>Личен бранд и растеж</h3><p>Ще изградиш име, на което хората вярват, и ще видиш как да добавиш още източници на доход.</p></li><li><img src="/r/t12.webp" alt="" width="760" height="475" loading="lazy"><h3>Бизнес основи и системи</h3><p>Ще подредиш документите, парите и времето си, за да расте всичко спокойно.</p></li><li class="main bonus"><h3>Бонус: женска енергия и манифестиране</h3><p>За увереността, емоциите и мечтите ти. Защото е трудно да правиш нещо свое, когато си изтощена.</p></li></ol></div></section><section><div class="in g"><div class="stick rv"><h2>Ще вървим <em>заедно</em></h2>
 <p class="mute">Най-трудното е да се учиш сама, без да има кого да попиташ. Затова в академията ще те чака и общност от жени, които вървят по същия път.</p></div>
 <div class="rv"><div class="comm" style="margin-top:0"><div><b>Седмични теми</b><p>Всяка седмица ще има една тема и една малка стъпка, която ще правим заедно.</p></div><div><b>Въпроси и отговори</b><p>Ще можеш да питаш, когато заседнеш. Ще ти отговарям аз, а с времето и другите жени вътре.</p></div><div><b>Малки победи</b><p>Ще споделяме всяка стъпка напред: първия пост, първия продукт, първия човек, който пита „Колко струва?“.</p></div><div><b>Никой няма да те съди</b><p>Ще можеш спокойно да кажеш „страх ме е“ и някой ще те разбере.</p></div></div></div></div></section><section class="band"><div class="in"><div class="rule" aria-hidden="true"><span></span><svg class="dia" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6Z"/></svg><span></span></div><p class="say">Когато правиш това, което обичаш, <em>се събуждаш с друго желание.</em></p>
 <p class="lead">Имаш повече сили за работата, за себе си и за хората, които обичаш.</p></div></section><section class="ivory"><div class="in"><div class="rv" style="max-width:760px"><h2>Какво се случва, <em>когато се запишеш</em></h2></div>
@@ -476,7 +435,7 @@ h1 em,h2 em,h3 em,.say em{font-family:"Oranienbaum","Times New Roman",serif!impo
 <div class="faq rv"><div class="acc"><details><summary><h3>Кога отваря академията?</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Още я изграждам и не искам да обещавам дата, която после да местя. Жените в списъка ще я научат първи.</p></div></details><details><summary><h3>Колко ще струва?</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Още не съм решила окончателно. Сигурно е едно: жените от списъка ще влязат на по-ниска цена от всички, които дойдат след тях. Ще ти пиша точната сума, преди да отворя, и ще решиш спокойно.</p></div></details><details><summary><h3>Записването задължава ли ме с нещо?</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Не. Списъкът е безплатен и не си длъжна да купуваш. Можеш да се отпишеш по всяко време с линка в края на всеки имейл.</p></div></details><details><summary><h3>За мен ли е, ако нямам никакъв опит онлайн?</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Да. Правя я точно за жени, които започват от нулата. С прости думи, стъпка по стъпка.</p></div></details><details><summary><h3>Нямам много време.</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Правя я за жени, които работят. Една малка стъпка на седмица е напълно достатъчна.</p></div></details><details><summary><h3>Обещаваш ли доход?</h3><span class="pm" aria-hidden="true"></span></summary><div class="body"><p>Не. Никой честен човек не може да ти обещае сума. Ще ти покажа стъпките, а резултатите ще зависят от теб и от работата, която вложиш.</p></div></details></div></div></div></section><section class="half rev ivory"><div class="in"><div class="rv"><h2>Влез в списъка, <em>докато вратите са още затворени</em></h2>
 <p class="lead">Не е нужно да решаваш нищо днес. Остави имейла си и ще бъдеш сред първите, които ще научат, когато отворя.</p>
 <div style="margin-top:36px"><a class="btn gold" href="#join">Запиши се в списъка</a></div><p class="sign" style="margin-top:30px;font:400 24px/1.3 var(--serif)">С обич, Али</p></div>
-<figure class="frame rv"><img width="1000" height="1300" src="/rozi/p_door.webp" loading="lazy" alt="Али в розова рокля, усмихната"></figure></div></section></main><footer><div class="in"><p>© 2026 Александрина Петкова · Femme Abundance Academy</p><p>Резултатите не са гарантирани и зависят от всяка жена. <a href="/akademiya/poveritelnost/">Политика за поверителност</a></p></div></footer>
+<figure class="frame rv"><img width="1000" height="1300" src="/r/burg.webp" loading="lazy" alt="Али, усмихната"></figure></div></section></main><footer><div class="in"><p>© 2026 Александрина Петкова · Femme Abundance Academy</p><p>Резултатите не са гарантирани и зависят от всяка жена. <a href="/akademiya/poveritelnost/">Политика за поверителност</a></p></div></footer>
 <div class="dock" id="dock"><a class="btn" href="#join">Запиши се в списъка</a></div><script>
 const nav=document.getElementById('nav'),dock=document.getElementById('dock'),join=document.getElementById('join');
 let joinVis=false;
