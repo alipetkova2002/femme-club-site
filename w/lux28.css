@@ -1,0 +1,94 @@
+/* ==== Одобреният дизайн от 28.12.2026: тъмночервена коприна, злато, Playfair + Montserrat ==== */
+:root,body{--paper:#FCFAF9!important;--ivory:#F6F0EE!important;--champ:#F1E8E4!important;--sage:#F6F0EE!important;--mist:#F6F0EE!important;--ink:#240708!important;--mute:#6B5351!important;--line:#E9D9C2!important;--night:#1E0304!important;--em-d:#1E0304!important;--red:#6E0A10!important;--rk:"Playfair Display",Georgia,serif!important;--it:"Playfair Display",Georgia,serif!important;--sans:"Montserrat",sans-serif;--body:"Montserrat",sans-serif;--silk:url(/w/silk28.webp)!important;
+--sh:0 10px 20px -8px rgba(40,4,6,.2),0 44px 70px -34px rgba(40,4,6,.32)!important}
+html{background:var(--paper)!important}body{background:var(--paper)!important;color:var(--ink)}
+h1,h2{text-transform:none!important;font-weight:400!important;letter-spacing:-.014em!important;line-height:1.13!important}
+h3{letter-spacing:-.005em}
+/* акценти: същият прав шрифт, златно фолио */
+:is(h1,h2,h3,.say,.b p,.pg) em:not(#x){display:inline!important;font-family:var(--serif)!important;font-style:normal!important;font-size:1em!important;font-weight:400!important;line-height:inherit!important;letter-spacing:inherit!important;text-transform:none!important;color:transparent!important;-webkit-text-fill-color:transparent!important;background:var(--foil-d)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.06em .02em .1em 0!important;margin:0!important}
+:is(.hero,.silk,.band:not(.day),.end,.dark,.tw .b,.vs div:last-child,.modz li.main,main>section.simple:first-child) :is(h1,h2,h3,.say,p) em:not(#x),.band:not(.day) .say em:not(#x){background-image:var(--foil)!important}
+main>section.simple:first-child .offer em:not(#x),.day em:not(#x){background-image:var(--foil-d)!important}
+/* коприна */
+.hbg{background:var(--silk) center/cover!important;opacity:1!important;filter:none!important}
+.hero{background:var(--night)!important}
+.hero::after{background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%)!important}
+body main .silk,.silk{background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%),var(--silk) center/cover #1E0304!important}
+.band:not(.day),.end,main>section.simple:first-child{background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%),var(--silk) center/cover #1E0304!important}
+.vs div:last-child,.modz li.main{background:linear-gradient(90deg,rgba(30,3,4,.82),rgba(30,3,4,.4)),var(--silk) center/cover #1E0304!important}
+.x::before{display:none!important}
+body>footer,footer{background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%),var(--silk) center/cover #1E0304!important;border-top:1px solid rgba(217,184,115,.3)!important}
+footer p,footer span{color:#DDBFB9!important}footer a{color:#E6CB8D!important}
+.flogo svg{height:78px!important;width:auto!important}.flogo b{color:#FBF3EE!important}
+/* мек блясък зад нея, без панел */
+.her{isolation:isolate}.her::before,.st::before{content:"";display:block!important;position:absolute;left:-18%!important;right:-18%!important;top:0!important;bottom:0!important;border:0;border-radius:0!important;box-shadow:none!important;background:radial-gradient(50% 52% at 50% 46%,rgba(176,48,50,.6),rgba(120,20,26,.3) 52%,rgba(60,6,10,0) 100%)!important;z-index:-1}
+.her img:not(#x),.hero .ali:not(#x){-webkit-mask-image:none!important;mask-image:none!important;filter:drop-shadow(0 0 34px rgba(12,0,0,.55))!important}
+/* лента: само логото, златен бутон */
+nav .logo b,nav .logo>.amark,nav .logo>svg,nav .logo>img{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lg28{display:block;height:58px;line-height:0}.lg28 svg{height:58px;width:auto;display:block}
+nav.on{background:rgba(252,250,249,.93)!important;box-shadow:0 1px 0 var(--line)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn{background:var(--foil)!important;background-size:220% 100%!important;background-position:12% 0!important;color:#1B1406!important;border:0!important;border-radius:var(--rb)!important;letter-spacing:.04em!important;text-transform:none!important;font-family:"Montserrat",sans-serif!important;font-weight:600!important;font-size:15px!important}
+.btn:hover{background-position:88% 0!important}.btn.o{background:none!important;box-shadow:inset 0 0 0 1px #A98543!important}.silk .btn.o,.hero .btn.o{color:#F6E3B8!important}
+nav .btn{font-size:13.5px!important;border-radius:14px!important}
+.kick{color:var(--gold)!important}.band .kick,.end .kick,main>section.simple:first-child :not(.offer)>.kick{color:#D9B873!important}
+/* текст: кремавото без жълто */
+:is(.hero,.silk,.band:not(.day),.end) :is(h1,h2){color:#FBF3EE!important;-webkit-text-fill-color:#FBF3EE}
+:is(.hero,.end,.band:not(.day)) :is(p,.lead,small){color:#F1DCD6}.silk p{color:#F1DCD6}
+.hero .lang,.hero small{color:#D9B873!important}
+.re,.fq{background:var(--ivory)!important}.pc{background:#fff!important}.tw .a{background:var(--ivory)!important}
+.ivory{background:var(--ivory)!important}
+.pg>*:not(.ps) h2,.q:not(.silk) h3{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important}
+.mo p,.day p,.day dd,.re p,.pa p,.ho p,.tw .a p,.fq p,.pg>*:not(.ps) p,.mute,.val,.covers small,.bump small,figcaption small{color:var(--mute)!important}
+.silk .q p,.q.silk p{color:#F1DCD6!important}.vr figcaption{color:#F1DCD6}.day .say{color:var(--ink)!important}
+.say2,.x,.ch .say,.fe dt,.hog .tx .say,.tw .a p{font-style:normal!important}
+.ch li::before{font-style:normal!important}
+.sheet::before,.pc::before,.q::after,.cards div::before,.hog .tx::before,.price::before,.paths div::before,.truths li::after{border-color:var(--line)!important}
+/* отметки и златни ромбове */
+.ls svg{color:#A47D3B!important;stroke:#A47D3B}
+.mk input{border-color:#B8934C!important}
+.bump{background:#fff!important;border:1px solid #D9BF86!important;border-radius:var(--ri)!important}.bump:has(input:checked){background:var(--ivory)!important;border-color:#A47D3B!important}
+/* корици и страници: по-малки, остри, с меки сенки, увеличават се с докосване */
+.covers img,.duo img,.peek img,.bonus img{border-radius:12px!important;box-shadow:0 2px 6px rgba(40,4,6,.1),0 18px 30px -12px rgba(40,4,6,.26),0 46px 64px -34px rgba(40,4,6,.34)!important}
+main>section.simple:first-child .duo img{box-shadow:0 24px 50px -18px rgba(12,0,0,.75)!important}
+.peek{width:min(1000px,100%);margin-inline:auto!important;margin-top:64px!important;gap:clamp(20px,2.8vw,38px)!important;overflow:visible!important}.peek img{cursor:zoom-in;height:auto!important;object-fit:contain!important}
+dialog.zoom28{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;overflow:visible}dialog.zoom28::backdrop{background:rgba(20,2,3,.82)}
+dialog.zoom28 img{display:block;width:auto;height:auto;max-width:min(92vw,720px);max-height:90vh;border-radius:14px;box-shadow:0 40px 90px -30px #000}
+dialog.zoom28 button{position:absolute;right:-8px;top:-8px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#240708;font:400 26px/1 sans-serif;cursor:pointer;box-shadow:0 8px 20px -6px rgba(0,0,0,.6)}
+/* DWA: логото горе вляво */
+.top .lg28{height:62px}.top .lg28 svg{height:62px}.top b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.top a{color:#F1DCD6!important}
+.legal .logo{display:block}.legal .logo b,.say>.logo b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.legal .logo>svg,.say>.logo>svg{display:none!important}
+.gf input[type=email]{border-color:#D9C3A0!important;border-radius:16px!important;color:var(--ink)}
+@media(max-width:900px){.lg28,.lg28 svg{height:46px}dialog.zoom28 button{right:2px;top:2px}.peek{display:flex!important;overflow-x:auto!important;scroll-snap-type:x mandatory;gap:18px!important;width:calc(100% + 40px)!important;margin-inline:-20px!important;padding:14px 20px 52px!important;scrollbar-width:none}.peek::-webkit-scrollbar{display:none}.peek img{flex:0 0 min(58vw,240px)!important;width:min(58vw,240px)!important;scroll-snap-align:center}}
+body *{font-variant-numeric:lining-nums}
+/* доизкусуряване */
+.hero .hg{padding-top:110px!important}
+.pc em:not(#x),.pg>*:not(.ps) em:not(#x){background-image:var(--foil-d)!important}
+.pc .btn.o{color:var(--ink)!important}
+.silk .b p,.b.silk p,.tw .b p{color:#FBF3EE!important}.tw .b p:first-child{color:#E6CB8D!important}
+.q2 p,.sign{font-style:normal!important}.q2 p{color:#FBF3EE}
+main>section.simple h1{margin-bottom:22px!important}main>section.simple .lead{margin-top:0}
+main>section.simple .dl{margin-top:30px}main>section.simple p+.sign{margin-top:26px}
+.offer .lead{color:var(--ink)!important}
+main,.peek{max-width:100vw}main{overflow-x:clip}
+.pr.pr.pr.pr .pc :is(h2,p) em:not(#x):not(#y){background-image:var(--foil-d)!important}
+.offer h2,.guar h2,.bonus h2{margin-bottom:18px!important}
+.modz li h3{margin-top:18px!important}
+.offer .covers img{height:auto!important;aspect-ratio:620/877;object-fit:cover}
+.fi .cta p,.fi .cta i{font-style:normal!important}
+.paths b+p{margin-top:12px}
+@media(max-width:900px){.hero .her img:not(#x){-webkit-mask-image:linear-gradient(#000 80%,transparent 99%)!important;mask-image:linear-gradient(#000 80%,transparent 99%)!important}}
+
+/* мокъп в началото на всяка страница */
+.mk28{position:relative;width:100%}.mk28::before{content:"";position:absolute;inset:-14% -12%;background:radial-gradient(50% 50% at 50% 48%,rgba(176,48,50,.55),rgba(120,20,26,.26) 54%,rgba(60,6,10,0) 100%)}.mk28 img{position:relative;display:block;width:100%!important;height:auto!important;max-width:none!important;box-shadow:none!important;border-radius:0!important}
+.mkt{position:relative;width:min(600px,88%);margin:0 auto 34px}
+.door.mkd{display:grid;place-items:center;border:0!important;background:linear-gradient(270deg,rgba(30,3,4,.5),rgba(30,3,4,.6)),var(--silk) center/cover #1E0304!important;padding:24px}.door.mkd img{position:relative!important;inset:auto!important;animation:none!important}
+@media(min-width:901px){.hero .in:has(>.mk28),.hero .hg:has(>.mk28){grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)!important;align-items:center!important;gap:44px!important}.two28{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}.hero .mk28{margin-right:-30px}}
+@media(max-width:900px){.hero .in:has(>.mk28)>.mk28,.hero .hg:has(>.mk28)>.mk28,.simple .g>.mk28{order:-1;margin:96px 0 6px}.simple .g>.mk28{margin:0 0 10px}.two28{display:flex;flex-direction:column;gap:26px}.two28>.mk28{order:-1}.door.mkd{height:auto!important;padding:28px 20px}}
+/* прелистването: без кутия */
+.vid video{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+@media(max-width:900px){.hero .hg:has(>.mk28)>.mk28{margin:34px 0 0!important}.hero .hg:has(>.mk28)>.copy{padding-top:26px!important}.hero.ty{position:relative}.hero.ty .say{position:static!important}.hero.ty .say>.logo{position:absolute;left:20px;top:20px;z-index:3;margin:0}.door.mkd{padding:96px 20px 0!important}}
+.hero.ty:has(.mkd){background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%),var(--silk) center/cover #1E0304!important}.hero.ty:has(.mkd)::after{display:none!important}.hero.ty:has(.mkd) .say,.door.mkd{background:none!important}
+.vid video{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)!important;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)!important}
+
+/* класната стая: по-малка (Али, 28.12) */
+.shot{max-width:600px!important;margin-inline:auto!important}
+@media(max-width:900px){.shot{max-width:min(86vw,440px)!important}}

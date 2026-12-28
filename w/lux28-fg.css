@@ -1,0 +1,23 @@
+/* Одобреният дизайн от 28.12.2026: free-guide */
+:root{--paper:#FCFAF9;--ivory:#F6F0EE;--ink:#240708;--mute:#6B5351;--line:#E9D9C2;--red:#6E0A10;--deep:#1E0304;--foil-d:linear-gradient(105deg,#6F5220 0%,#9C7838 30%,#B8934C 46%,#8A6829 64%,#6F5220 100%);--serif:"Instrument Serif",Georgia,serif}
+h1,h2,h3{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.012em!important}
+h1{font-size:clamp(46px,5.9vw,88px)!important;line-height:1.02!important}h2{font-size:clamp(38px,4.3vw,64px)!important;line-height:1.06!important}
+body{font-weight:500}
+.it,.wine .it,.pick h2 .it,.path h2 .it,.me h2 .it{font-family:var(--serif);font-style:normal!important;font-weight:400!important;letter-spacing:inherit;color:transparent!important;background:var(--foil-d);-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.04em .02em .1em 0}
+.wine .it{background-image:var(--foil)}
+.wine canvas{display:none}.wine{background:url(/w/silk28.webp) center/cover #1E0304!important;color:#FBF3EE}
+.wine::after{background:linear-gradient(90deg,rgba(30,3,4,.88) 0%,rgba(30,3,4,.5) 50%,rgba(30,3,4,.18) 100%)!important}
+.hero .lead{color:#F1DCD6}
+.mark b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.lg28,.lg28 svg{display:block;height:58px;width:auto}.bar .in{padding-block:14px!important}
+.bar.solid{background:rgba(252,250,249,.93)!important;box-shadow:0 1px 0 var(--line)!important}.bar.solid .go{color:var(--ink)!important;border-color:#B8934C}
+.btn,.btn.red{background:var(--foil)!important;background-size:200% 100%!important;color:#1B1406!important;text-transform:none!important;letter-spacing:.03em!important;font-size:15px!important}
+.bar .go{text-transform:none;letter-spacing:.03em;font-size:14px}
+.cover .bk::after{display:none}.cover .bk,.cover .bk img{border-radius:12px}
+.chip{border-radius:16px}.chip[aria-pressed=true]{background:var(--red)}
+footer{background:linear-gradient(90deg,rgba(30,3,4,.88),rgba(30,3,4,.3)),url(/w/silk28.webp) center/cover #1E0304!important}
+@media(max-width:900px){.lg28,.lg28 svg{height:46px}}
+.wine p[class]:not(.lead):not(.note):not(.err),.say,.big p{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.01em}
+
+.mk28{position:relative;width:100%}.mk28 img{display:block;width:100%;height:auto;max-width:none}
+@media(max-width:900px){.hero .in>.mk28{order:-1}}
+@media(min-width:901px){.hero .in:has(>.mk28){grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)!important;align-items:center!important;gap:44px!important}.hero .in>.mk28{margin-right:-30px}}
