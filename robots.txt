@@ -5,3 +5,4 @@ Disallow: /zhenska-svoboda/bonus-
 Disallow: /naruchnici/blagodarya/
 Disallow: /sledvashta-stapka/
 Disallow: /blagodarya-ti/
+Disallow: /obuchi-svoya-claude/dostap-
